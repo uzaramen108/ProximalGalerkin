@@ -78,11 +78,11 @@ def solve_problem(
     r2 = x_coords[0]**2 + x_coords[1]**2  # 중심으로부터 거리의 제곱 (x^2 + y^2)
     
     R_mesh = 1.0   # 짐작되는 메시의 반지름 (사용하는 메시 크기에 맞게 수정)
-    f_max = -5.0   # 중심부(r=0)에서 가해질 최대 하중 (원하는 세기로 조절)
+    f_max = -1.0   # 중심부(r=0)에서 가해질 최대 하중 (원하는 세기로 조절)
     
     # 공식: f(x,y) = f_max * (1 - r^2 / R^2)
     # 중심에선 f_max, 테두리(R_mesh)에선 0이 됩니다.
-    f = f_max * (1.0 - r2 / (R_mesh**2))
+    f = f_max # * (1.0 - r2 / (R_mesh**2))
     # 여기까지 수정.
 
     # Define BCs
@@ -107,9 +107,9 @@ def solve_problem(
         phi_vals = np.full_like(x[0], -10.0) 
         
         # ─── 파라미터 설정 (입맛에 맞게 조절하세요) ───
-        R = 0.1        # 원관(파이프)의 반지름 (굵기)
-        L = 0.4       # 파이프 간의 간격 (격자의 촘촘함)
-        Z_top = -0.2   # 파이프 가장 윗면의 높이 (장애물 최대 높이)
+        R = 0.02        # 원관(파이프)의 반지름 (굵기)
+        L = 0.2       # 파이프 간의 간격 (격자의 촘촘함)
+        Z_top = -0.02  # 파이프 가장 윗면의 높이 (장애물 최대 높이)
         Z_center = Z_top - R  # 파이프 중심축의 높이
         # ──────────────────────────────────────────────
         
@@ -163,7 +163,7 @@ def solve_problem(
         "pc_factor_mat_solver_type": "mumps",
         "ksp_error_if_not_converged": True,
         "ksp_monitor": None,
-        "snes_monitor": None,
+        "snes_monitor": "", #"snes_monitor" None에서 ""로 변경,
         "snes_error_if_not_converged": True,
         "snes_linesearch_type": "bt",
         "snes_rtol": 1e-6,
@@ -182,6 +182,10 @@ def solve_problem(
     )
     H1increment_form = fem.form(inner(grad(u - u_k), grad(u - u_k)) * dx + (u - u_k) ** 2 * dx)
     L2increment_form = fem.form((psi - psi_k)**2 * dx)
+
+    # Proximal point outer loop 바로 위에 추가
+    V_primal_out, _ = V.sub(0).collapse()
+    u_vis = fem.Function(V_primal_out, name="u")
 
     # Proximal point outer loop
     n = 0
@@ -202,6 +206,19 @@ def solve_problem(
     step_sizes = []
     primal_increments = []
     latent_increments = []
+
+    # # Save data
+    cwd = Path.cwd()
+    output_dir = cwd / "output"
+    output_dir.mkdir(exist_ok=True)
+
+    # ★ 추가: 현재 루프의 u 저장
+    '''
+    u_vis.interpolate(sol.sub(0))
+    loop_filename = output_dir / f"example_polyorder{polynomial_order}_{0}.bp"
+    with io.VTXWriter(msh.comm, loop_filename, [u_vis]) as bp:
+        bp.write(float(0))
+    '''
     for k in range(maximum_number_of_outer_loop_iterations):
         # Update step size
         if step_size_rule == "constant":
@@ -223,7 +240,24 @@ def solve_problem(
         converged_reason = problem.solver.getConvergedReason()
         n = problem.solver.getIterationNumber()
         rank_print(f"Newton steps: {n}   Converged: {converged_reason}", msh.comm)
-
+        # ★ 디버그 추가 1: 접촉 면적 추적 (u가 phi와 오차 1e-4 이내로 맞닿은 영역의 넓이)
+        contact_form = fem.form(conditional(lt(u, phi + 1e-4), fem.Constant(msh, 1.0), fem.Constant(msh, 0.0)) * dx)
+        contact_area = allreduce_scalar(contact_form)
+        rank_print(f"[DEBUG] Loop {k+1} | Contact Area: {contact_area:.6f}", msh.comm)
+        # ★ 디버그 추가 2: 잠재 변수(psi)의 최댓값 추적
+        V_psi, _ = V.sub(1).collapse()
+        psi_func = fem.Function(V_psi)
+        psi_func.interpolate(sol.sub(1))
+        max_psi = np.max(psi_func.x.array)
+        rank_print(f"[DEBUG] Loop {k+1} | Max psi: {max_psi:.4f} | exp(psi) scale: {np.exp(max_psi):.2e}", msh.comm)
+        
+        '''
+        # ★ 추가: 현재 루프의 u 저장
+        u_vis.interpolate(sol.sub(0))
+        loop_filename = output_dir / f"example_polyorder{polynomial_order}_{k+1}.bp"
+        with io.VTXWriter(msh.comm, loop_filename, [u_vis]) as bp:
+            bp.write(float(k))
+        '''
         # Check outer loop convergence
         energy = allreduce_scalar(energy_form)
         complementarity = np.abs(allreduce_scalar(complementarity_form))
@@ -267,6 +301,26 @@ def solve_problem(
     V_primal, primal_to_mixed = V.sub(0).collapse()
 
     num_primal_dofs = V_primal.dofmap.index_map.size_global
+
+    # ==========================================================
+    # ★ 추가: LVPP의 Dual Variable (Contact Pressure) 계산 및 저장
+    # ==========================================================
+    # PG 방법론에서 반발력(Dual)은 수식적으로 (psi_k - psi) / alpha 입니다.
+    dual_expr = (psi_k - psi) / alpha
+    
+    # 반발력을 담을 FEniCS 함수 생성 (이름을 SNES와 똑같이 맞춤)
+    dual_func = fem.Function(V_primal, name="contact_pressure")
+    
+    # UFL 수식을 계산하여 함수에 보간(Interpolate)
+    expr = fem.Expression(dual_expr, V_primal.element.interpolation_points)
+    dual_func.interpolate(expr)
+    
+    # Paraview 확인용 .bp 파일로 저장
+    dual_bp_filename = output_dir / f"pg_dual_{num_primal_dofs}.bp"
+    with io.VTXWriter(msh.comm, dual_bp_filename, [dual_func]) as bp:
+        bp.write(0.0)
+    rank_print(f"✅ PG Dual (Contact Pressure) successfully saved to: {dual_bp_filename}", msh.comm)
+    # ==========================================================
 
     phi_out_space = fem.functionspace(msh, basix.ufl.element("Lagrange", msh.basix_cell(), 6))
     phi_out = fem.Function(phi_out_space, name="phi")

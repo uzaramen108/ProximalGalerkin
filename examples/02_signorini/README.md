@@ -29,3 +29,7 @@ python3 signorini_dolfinx.py --alpha_0=0.005 --degree=2 --disp=-0.10 --n-max-ite
 python3 signorini_dolfinx.py --alpha_0=0.005 --degree=2 --disp=-0.15 --n-max-iterations=250 --alpha_scheme=doubling --output=medium_disp file --filename=meshes/half_sphere.xdmf
 python3 signorini_dolfinx.py --alpha_0=0.005 --degree=2 --disp=-0.20 --n-max-iterations=250 --alpha_scheme=doubling --output=large_disp file --filename=meshes/half_sphere.xdmf
 ```
+mv examples/02_obstacle_problem/coarse /c/Users/parkg/Downloads/
+mv examples/02_obstacle_problem/medium /c/Users/parkg/Downloads/
+mv examples/02_obstacle_problem/fine /c/Users/parkg/Downloads/
+mv examples/02_obstacle_problem/output /c/Users/parkg/Downloads/

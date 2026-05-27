@@ -14,7 +14,7 @@ from pathlib import Path
 
 from mpi4py import MPI
 from petsc4py import PETSc
-
+import pandas as pd
 import dolfinx.fem.petsc
 import numpy as np
 import ufl
@@ -49,9 +49,9 @@ def snes_solve(
         phi_vals = np.full_like(x[0], -10.0) 
         
         # ─── 파라미터 설정 (입맛에 맞게 조절하세요) ───
-        R = 0.1        # 원관(파이프)의 반지름 (굵기)
-        L = 0.4       # 파이프 간의 간격 (격자의 촘촘함)
-        Z_top = -0.2   # 파이프 가장 윗면의 높이 (장애물 최대 높이)
+        R = 0.02        # 원관(파이프)의 반지름 (굵기)
+        L = 0.2       # 파이프 간의 간격 (격자의 촘촘함)
+        Z_top = -0.02  # 파이프 가장 윗면의 높이 (장애물 최대 높이)
         Z_center = Z_top - R  # 파이프 중심축의 높이
         # ──────────────────────────────────────────────
         
@@ -88,10 +88,10 @@ def snes_solve(
     r2 = x_coords[0]**2 + x_coords[1]**2  # 중심으로부터 거리의 제곱 (x^2 + y^2)
     
     R_mesh = 1.0   # 사용하는 메시(원판)의 반지름
-    f_max = -5.0   # 중심부에서 아래로 누르는 최대 하중 (이전 코드와 동일하게 설정)
+    f_max = -1   # 중심부에서 아래로 누르는 최대 하중 (이전 코드와 동일하게 설정)
     
     # 중심(r=0)에선 f_max, 테두리(R_mesh)에선 0이 되는 포물선 분포
-    f_expression = f_max * (1.0 - r2 / (R_mesh**2))
+    f_expression = f_max # * (1.0 - r2 / (R_mesh**2))
     
     # 안전장치: 메시 밖에서 하중이 반대로 작용하는 것을 방지
     f = ufl.conditional(ufl.gt(f_expression, 0.0), 0.0, f_expression)
@@ -118,12 +118,92 @@ def snes_solve(
 
     num_iterations = problem.solver.getIterationNumber()
 
+    # --- ★ 추가: 폴더 경로가 주어졌을 때만 내부에서 계산하고 저장 ---
+    cwd = Path.cwd()
+    output_dir = cwd / "output"
+    output_dir.mkdir(exist_ok=True)
+
+    outdir = Path.cwd() / "output"
+    outdir.mkdir(parents=True, exist_ok=True)
+
+        
+    # [추가 1] Dual Variable (Contact Pressure / Residual) 계산 및 저장
+    residual_form = dolfinx.fem.form(F)
+    
+    # ★ 수정 포인트: dolfinx.fem.petsc 를 명시하여 조립합니다.
+    residual_vector = dolfinx.fem.petsc.assemble_vector(residual_form)
+    residual_vector.ghostUpdate(addv=PETSc.InsertMode.ADD, mode=PETSc.ScatterMode.REVERSE)
+
+    # 반발력을 담을 FEniCS 함수 생성
+    dual_func = dolfinx.fem.Function(V, name="contact_pressure")
+    
+    # 벡터 값을 FEniCS 함수로 복사 후 병렬 ghost 업데이트
+    dual_func.x.array[:] = residual_vector.array[:]
+    dual_func.x.scatter_forward() 
+
+    mesh_dof = V.dofmap.index_map.size_global
+    
+    # Paraview 확인용 .bp 파일로 저장
+    dual_bp_filename = outdir / f"snes_dual_{mesh_dof}.bp"
+    with dolfinx.io.VTXWriter(mesh.comm, dual_bp_filename, [dual_func]) as bp:
+        bp.write(0.0)
+    print(f"✅ SNES Dual (Contact Pressure) successfully saved to: {dual_bp_filename}")
+        
+    # Energy 계산
+    energy_form = dolfinx.fem.form(0.5 * ufl.inner(ufl.grad(uh), ufl.grad(uh)) * ufl.dx - f * uh * ufl.dx)
+    final_energy = mesh.comm.allreduce(dolfinx.fem.assemble_scalar(energy_form), op=MPI.SUM)
+
+    # ==========================================================
+    # ★ 수정됨: 진짜 곡면(phi_exact)을 기준으로 Feasibility 계산
+    # ==========================================================
+    import basix
+
+    quadrature_degree = 6
+    Qe = basix.ufl.quadrature_element(
+        mesh.topology.cell_name(), degree=quadrature_degree
+    )
+    Vq = dolfinx.fem.functionspace(mesh, Qe)
+    phi_q = dolfinx.fem.Function(Vq)
+    phi_q.interpolate(phi_set)
+
+    dx_q = ufl.Measure("dx", domain=mesh,
+                    metadata={"quadrature_degree": quadrature_degree})
+    feas_form = dolfinx.fem.form(
+        ufl.conditional(ufl.lt(uh, phi_q), phi_q - uh, dolfinx.default_scalar_type(0.0)) * dx_q
+    )
+    final_feasibility = mesh.comm.allreduce(dolfinx.fem.assemble_scalar(feas_form), op=MPI.SUM)
+    # ==========================================================
+    
+    mesh_dof = V.dofmap.index_map.size_global
+    
+    results_data = {
+        "Solver": ["SNES"],
+        "Mesh_DOF": [mesh_dof],
+        "Total_Iterations": [num_iterations],
+        "Final_Energy": [final_energy],
+        "Final_Feasibility": [final_feasibility]
+    }
+    
+    outdir = Path.cwd() / "output"                  # 무조건 현재 폴더 아래의 output 폴더를 잡음
+    outdir.mkdir(parents=True, exist_ok=True)       # 에러 났던 save_csv_dir 대신 outdir 사용
+    
+    csv_filename = outdir / f"solver_comparison_snes_{mesh_dof}_results.csv"
+    
+    df_new = pd.DataFrame(results_data)
+    
+    if csv_filename.exists():
+        df_new.to_csv(csv_filename, mode='a', header=False, index=False)
+    else:
+        df_new.to_csv(csv_filename, mode='w', header=True, index=False)
+    print(f"\n✅ SNES Results successfully saved to: {csv_filename}")
+    # -------------------------------------------------------------
+
     mesh = uh.function_space.mesh
     degree = mesh.geometry.cmap.degree
     V_out = dolfinx.fem.functionspace(mesh, ("Lagrange", degree))
     u_out = dolfinx.fem.Function(V_out, name="llvp")
     u_out.interpolate(uh)
-
+    
     return u_out, num_iterations
 
 

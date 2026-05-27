@@ -12,7 +12,6 @@ cd shared/examples/01_obstacle_problem
 여기까지 했으면 이제 fenics 제대로 설치되었는지 확인 필요
 
 python -c "import dolfinx; print(dolfinx.__version__)"
-
 0.10.0 나오면 다음 명령어 실행
 
 python3 generate_mesh_gmsh.py
