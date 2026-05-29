@@ -47,7 +47,7 @@ def setup_problem(
     with dolfinx.io.XDMFFile(MPI.COMM_WORLD, filename, "r") as xdmf:
         mesh = xdmf.read_mesh(name="mesh")
 
-    Vh = dolfinx.fem.functionspace(mesh, ("Lagrange", 1))
+    Vh = dolfinx.fem.functionspace(mesh, ("Lagrange", 2))
     u = ufl.TrialFunction(Vh)
     v = ufl.TestFunction(Vh)
 

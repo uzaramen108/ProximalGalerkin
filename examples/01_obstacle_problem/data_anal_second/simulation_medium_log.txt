@@ -1,0 +1,1428 @@
+ WARNING: To use the requested linear solver ssids, the environment variables
+          OMP_CANCELLATION and OMP_PROC_BIND must both be set to TRUE
+ WARNING: To use the requested linear solver ssids, the environment variables
+          OMP_CANCELLATION and OMP_PROC_BIND must both be set to TRUE
+  Problem:  (n = 204549): TRB stopping tolerance = 1.0000E-05
+
+It              f        pgrad      ratio   radius # active # fact         time 
+0          0.0000E+00  8.0420E-03           1.0E+02   1480  
+1         -4.8198E-02  1.8757E-02  1.0E+00  1.0E+02   8264   0            28.35
+2         -4.8329E-02  2.7892E-03  1.0E+00  1.0E+02   7976   0            28.79
+3         -4.8334E-02  1.0451E-03  1.0E+00  1.0E+08   7830   0            30.36
+4         -4.8334E-02  2.4871E-04  1.0E+00  1.0E+08   7790   0            31.93
+5         -4.8334E-02  3.3918E-05  1.0E+00  1.0E+08   7773   0            33.59
+6         -4.8334E-02  3.1139E-13  1.0E+00  1.0E+08   7770   0            35.35
+
+  Problem:  (n = 204549): TRB stopping tolerance = 1.0000E-05
+  Second-order model used
+  Final Hessian semi-bandwidth (original, re-ordered) = 1784, 1784
+  Diagonal TR-norm used
+  Total time = 35.35 seconds
+
+  0 SNES Function norm 9.932579902577e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 9.932579902577e-02
+    1 KSP Residual norm 1.210036131417e-13
+  1 SNES Function norm 8.442134914737e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 8.442134914737e-02
+    1 KSP Residual norm 5.655013444033e-14
+  2 SNES Function norm 7.458694343933e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 7.458694343933e-02
+    1 KSP Residual norm 3.753872139058e-14
+  3 SNES Function norm 6.005757384991e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 6.005757384991e-02
+    1 KSP Residual norm 2.106695033767e-14
+  4 SNES Function norm 5.398561805302e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.398561805302e-02
+    1 KSP Residual norm 2.305224208224e-14
+  5 SNES Function norm 7.893467654700e-03
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 7.893467654700e-03
+    1 KSP Residual norm 1.772185010315e-14
+  6 SNES Function norm 3.728211049053e-04
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.728211049053e-04
+    1 KSP Residual norm 2.248163766220e-15
+  7 SNES Function norm 2.314986889584e-04
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.314986889584e-04
+    1 KSP Residual norm 4.321743964772e-16
+  8 SNES Function norm 2.253724423522e-04
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.253724423522e-04
+    1 KSP Residual norm 1.167206597200e-16
+  9 SNES Function norm 1.893252751944e-04
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.893252751944e-04
+    1 KSP Residual norm 1.021642880929e-16
+ 10 SNES Function norm 6.813159146824e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 6.813159146824e-05
+    1 KSP Residual norm 2.227699912802e-17
+ 11 SNES Function norm 2.458515471375e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.458515471375e-05
+    1 KSP Residual norm 7.790718899083e-18
+ 12 SNES Function norm 8.944397163596e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 8.944397163596e-06
+    1 KSP Residual norm 2.166060127647e-18
+ 13 SNES Function norm 3.345855800761e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.345855800761e-06
+    1 KSP Residual norm 5.311300343317e-19
+ 14 SNES Function norm 1.266741390157e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.266741390157e-06
+    1 KSP Residual norm 1.957812408323e-19
+ 15 SNES Function norm 4.549518890617e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 4.549518890617e-07
+    1 KSP Residual norm 2.265321510352e-19
+ 16 SNES Function norm 1.393834106466e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.393834106466e-07
+    1 KSP Residual norm 1.493969767016e-19
+ 17 SNES Function norm 2.792353199252e-08
+  0 SNES Function norm 6.239894621537e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 6.239894621537e-02
+    1 KSP Residual norm 7.548493005768e-16
+  1 SNES Function norm 6.530960985300e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 6.530960985300e-05
+    1 KSP Residual norm 3.770192600478e-16
+  2 SNES Function norm 3.210302720296e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.210302720296e-06
+    1 KSP Residual norm 1.441387849379e-17
+  3 SNES Function norm 6.236330049639e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 6.236330049639e-07
+    1 KSP Residual norm 1.063812983758e-18
+  4 SNES Function norm 1.856613965152e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.856613965152e-07
+    1 KSP Residual norm 1.168327597466e-19
+  5 SNES Function norm 3.961397433300e-08
+  0 SNES Function norm 3.231072099002e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.231072099002e-02
+    1 KSP Residual norm 5.813167466133e-16
+  1 SNES Function norm 3.200658364656e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.200658364656e-05
+    1 KSP Residual norm 2.721102301342e-16
+  2 SNES Function norm 5.115257036683e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.115257036683e-06
+    1 KSP Residual norm 2.167818142272e-17
+  3 SNES Function norm 8.354936954031e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 8.354936954031e-07
+    1 KSP Residual norm 1.487363341612e-18
+  4 SNES Function norm 2.622933769175e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.622933769175e-07
+    1 KSP Residual norm 2.404872976717e-19
+  5 SNES Function norm 8.384074785703e-08
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 8.384074785703e-08
+    1 KSP Residual norm 9.800899404509e-20
+  6 SNES Function norm 2.265246123925e-08
+  0 SNES Function norm 6.364262168097e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 6.364262168097e-02
+    1 KSP Residual norm 2.753778640702e-16
+  1 SNES Function norm 6.508481288329e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 6.508481288329e-06
+    1 KSP Residual norm 2.535507093963e-16
+  2 SNES Function norm 1.724062263581e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.724062263581e-06
+    1 KSP Residual norm 1.793281763030e-17
+  3 SNES Function norm 1.220199712150e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.220199712150e-07
+    1 KSP Residual norm 1.165201780002e-18
+  4 SNES Function norm 1.139521710161e-08
+  0 SNES Function norm 1.609634532644e-01
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.609634532644e-01
+    1 KSP Residual norm 1.701376288962e-16
+  1 SNES Function norm 2.827138508315e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.827138508315e-06
+    1 KSP Residual norm 6.407098594514e-17
+  2 SNES Function norm 9.516042876362e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 9.516042876362e-07
+    1 KSP Residual norm 4.513125251577e-18
+  3 SNES Function norm 3.088119165199e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.088119165199e-07
+    1 KSP Residual norm 5.442133594192e-19
+  4 SNES Function norm 1.031186114286e-07
+  0 SNES Function norm 5.048022534986e-01
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.048022534986e-01
+    1 KSP Residual norm 1.638905393071e-16
+  1 SNES Function norm 1.424188238071e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.424188238071e-06
+    1 KSP Residual norm 5.124414044450e-17
+  2 SNES Function norm 4.618131302196e-07
+  0 SNES Function norm 2.627330871713e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.627330871713e+00
+    1 KSP Residual norm 6.480697323382e-16
+  1 SNES Function norm 3.274473236075e-07
+  0 SNES Function norm 3.096811314091e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.096811314091e+00
+    1 KSP Residual norm 7.955576464861e-16
+  1 SNES Function norm 8.710143699883e-08
+  0 SNES Function norm 3.095062788960e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.095062788960e+00
+    1 KSP Residual norm 7.614034215455e-16
+  1 SNES Function norm 1.686758885114e-08
+  0 SNES Function norm 5.812252111568e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.812252111568e-02
+    1 KSP Residual norm 3.119126519816e-13
+  1 SNES Function norm 4.939030434777e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 4.939030434777e-02
+    1 KSP Residual norm 1.444364882668e-13
+  2 SNES Function norm 4.363532019932e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 4.363532019932e-02
+    1 KSP Residual norm 9.593212967296e-14
+  3 SNES Function norm 3.513431488461e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.513431488461e-02
+    1 KSP Residual norm 5.359452603986e-14
+  4 SNES Function norm 3.156052381587e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.156052381587e-02
+    1 KSP Residual norm 6.116706573355e-14
+  5 SNES Function norm 4.590916822961e-03
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 4.590916822961e-03
+    1 KSP Residual norm 4.322294215734e-14
+  6 SNES Function norm 2.148389527654e-04
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.148389527654e-04
+    1 KSP Residual norm 5.243604702328e-15
+  7 SNES Function norm 6.155893102822e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 6.155893102822e-05
+    1 KSP Residual norm 8.199649836702e-16
+  8 SNES Function norm 5.036915755605e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.036915755605e-05
+    1 KSP Residual norm 2.351099535507e-16
+  9 SNES Function norm 1.740360418553e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.740360418553e-05
+    1 KSP Residual norm 3.473797526384e-17
+ 10 SNES Function norm 6.287736083780e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 6.287736083780e-06
+    1 KSP Residual norm 8.911791945509e-18
+ 11 SNES Function norm 2.282502823366e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.282502823366e-06
+    1 KSP Residual norm 3.695223756030e-18
+ 12 SNES Function norm 8.186035954373e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 8.186035954373e-07
+    1 KSP Residual norm 1.654027398839e-18
+ 13 SNES Function norm 2.865838308769e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.865838308769e-07
+    1 KSP Residual norm 7.793650063689e-19
+ 14 SNES Function norm 9.376812293693e-08
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 9.376812293693e-08
+    1 KSP Residual norm 4.035533621398e-19
+ 15 SNES Function norm 2.555012575400e-08
+  0 SNES Function norm 3.462179803253e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.462179803253e-02
+    1 KSP Residual norm 1.989285291393e-15
+  1 SNES Function norm 3.349589851710e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.349589851710e-05
+    1 KSP Residual norm 1.420213741944e-15
+  2 SNES Function norm 3.020091966158e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.020091966158e-05
+    1 KSP Residual norm 1.269280363068e-15
+  3 SNES Function norm 2.722644265861e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.722644265861e-05
+    1 KSP Residual norm 1.137741330724e-15
+  4 SNES Function norm 7.328904911633e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 7.328904911633e-06
+    1 KSP Residual norm 4.284608592924e-17
+  5 SNES Function norm 5.748986868036e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.748986868036e-06
+    1 KSP Residual norm 3.389704492013e-17
+  6 SNES Function norm 1.529404277919e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.529404277919e-06
+    1 KSP Residual norm 1.500211595485e-18
+  7 SNES Function norm 5.234235859829e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.234235859829e-07
+    1 KSP Residual norm 5.090430724940e-19
+  8 SNES Function norm 1.746169579222e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.746169579222e-07
+    1 KSP Residual norm 2.358707232183e-19
+  9 SNES Function norm 5.657184306546e-08
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.657184306546e-08
+    1 KSP Residual norm 1.029064683606e-19
+ 10 SNES Function norm 1.775251315874e-08
+  0 SNES Function norm 2.266513361665e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.266513361665e-02
+    1 KSP Residual norm 7.400044302918e-16
+  1 SNES Function norm 4.435937701526e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 4.435937701526e-05
+    1 KSP Residual norm 3.249705398678e-16
+  2 SNES Function norm 4.013653928148e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 4.013653928148e-05
+    1 KSP Residual norm 3.057858202036e-16
+  3 SNES Function norm 1.485385950047e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.485385950047e-05
+    1 KSP Residual norm 1.617966590168e-17
+  4 SNES Function norm 5.447749211356e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.447749211356e-06
+    1 KSP Residual norm 1.123376432090e-18
+  5 SNES Function norm 2.002119455652e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.002119455652e-06
+    1 KSP Residual norm 3.548882965975e-19
+  6 SNES Function norm 7.378967183195e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 7.378967183195e-07
+    1 KSP Residual norm 2.262228943401e-19
+  7 SNES Function norm 2.722439205926e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.722439205926e-07
+    1 KSP Residual norm 2.746846288901e-19
+  8 SNES Function norm 1.011706687363e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.011706687363e-07
+    1 KSP Residual norm 1.015615890634e-19
+  9 SNES Function norm 3.885639419509e-08
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.885639419509e-08
+    1 KSP Residual norm 7.381749817096e-20
+ 10 SNES Function norm 1.529944347769e-08
+  0 SNES Function norm 5.273067966180e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.273067966180e-02
+    1 KSP Residual norm 2.613848199115e-16
+  1 SNES Function norm 1.760863976017e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.760863976017e-06
+    1 KSP Residual norm 7.063824268837e-17
+  2 SNES Function norm 6.381405035031e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 6.381405035031e-07
+    1 KSP Residual norm 7.233098269772e-18
+  3 SNES Function norm 2.264583078896e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.264583078896e-07
+    1 KSP Residual norm 5.869499569012e-19
+  4 SNES Function norm 7.884817846407e-08
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 7.884817846407e-08
+    1 KSP Residual norm 1.135837089700e-19
+  5 SNES Function norm 2.559283384968e-08
+  0 SNES Function norm 1.241601753114e-01
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.241601753114e-01
+    1 KSP Residual norm 1.373986073677e-16
+  1 SNES Function norm 1.593137869866e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.593137869866e-06
+    1 KSP Residual norm 2.272187498341e-17
+  2 SNES Function norm 5.793894894690e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.793894894690e-07
+    1 KSP Residual norm 2.260116360460e-18
+  3 SNES Function norm 2.096131340890e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.096131340890e-07
+    1 KSP Residual norm 7.886296908576e-19
+  4 SNES Function norm 7.475236651000e-08
+  0 SNES Function norm 3.898514748438e-01
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.898514748438e-01
+    1 KSP Residual norm 1.364603445502e-16
+  1 SNES Function norm 5.015477499382e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.015477499382e-02
+    1 KSP Residual norm 6.142079176775e-17
+  2 SNES Function norm 1.845091161271e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.845091161271e-02
+    1 KSP Residual norm 7.031461147413e-18
+  3 SNES Function norm 6.787710923377e-03
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 6.787710923377e-03
+    1 KSP Residual norm 3.350177054434e-18
+  4 SNES Function norm 2.497059171743e-03
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.497059171743e-03
+    1 KSP Residual norm 4.522519132184e-18
+  5 SNES Function norm 9.186166211973e-04
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 9.186166211973e-04
+    1 KSP Residual norm 5.719989714700e-18
+  6 SNES Function norm 3.379400028924e-04
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.379400028924e-04
+    1 KSP Residual norm 1.822752081178e-18
+  7 SNES Function norm 1.243209826709e-04
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.243209826709e-04
+    1 KSP Residual norm 1.440030371670e-18
+  8 SNES Function norm 4.573494875556e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 4.573494875556e-05
+    1 KSP Residual norm 9.312257692592e-19
+  9 SNES Function norm 1.682480092898e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.682480092898e-05
+    1 KSP Residual norm 4.670480180299e-19
+ 10 SNES Function norm 6.189439028239e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 6.189439028239e-06
+    1 KSP Residual norm 1.444951763185e-19
+ 11 SNES Function norm 2.276997960502e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.276997960502e-06
+    1 KSP Residual norm 1.236653142207e-19
+ 12 SNES Function norm 8.376994937521e-07
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 8.376994937521e-07
+    1 KSP Residual norm 6.832646101501e-20
+ 13 SNES Function norm 3.081741122442e-07
+  0 SNES Function norm 2.060309437367e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.060309437367e+00
+    1 KSP Residual norm 6.721752959941e-16
+  1 SNES Function norm 1.854278493631e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.854278493631e+00
+    1 KSP Residual norm 6.005226486155e-16
+  2 SNES Function norm 1.668850644268e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.668850644268e+00
+    1 KSP Residual norm 5.237954184592e-16
+  3 SNES Function norm 1.501965579841e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.501965579841e+00
+    1 KSP Residual norm 4.580876884646e-16
+  4 SNES Function norm 1.351769021857e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.351769021857e+00
+    1 KSP Residual norm 4.019143965547e-16
+  5 SNES Function norm 1.216592119671e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.216592119671e+00
+    1 KSP Residual norm 3.598368618441e-16
+  6 SNES Function norm 1.564109837595e-06
+  0 SNES Function norm 2.533501438333e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.533501438333e+00
+    1 KSP Residual norm 6.572582063370e-16
+  1 SNES Function norm 2.280151294499e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.280151294499e+00
+    1 KSP Residual norm 5.930307837444e-16
+  2 SNES Function norm 2.052136165049e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.052136165049e+00
+    1 KSP Residual norm 5.319342037867e-16
+  3 SNES Function norm 1.846922548544e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.846922548544e+00
+    1 KSP Residual norm 4.816877223876e-16
+  4 SNES Function norm 1.662230293690e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.662230293690e+00
+    1 KSP Residual norm 4.403148850135e-16
+  5 SNES Function norm 1.496007264321e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.496007264321e+00
+    1 KSP Residual norm 3.966848110547e-16
+  6 SNES Function norm 1.346406537889e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.346406537889e+00
+    1 KSP Residual norm 3.495633642702e-16
+  7 SNES Function norm 1.211765884100e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.211765884100e+00
+    1 KSP Residual norm 3.160158085466e-16
+  8 SNES Function norm 1.090589295690e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.090589295690e+00
+    1 KSP Residual norm 2.794490802492e-16
+  9 SNES Function norm 8.628702337342e-01
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 8.628702337342e-01
+    1 KSP Residual norm 3.231944607561e-15
+ 10 SNES Function norm 3.174322188166e-01
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.174322188166e-01
+    1 KSP Residual norm 4.032432653600e-16
+ 11 SNES Function norm 1.167767895072e-01
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.167767895072e-01
+    1 KSP Residual norm 7.045151112586e-17
+ 12 SNES Function norm 4.295977998989e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 4.295977998989e-02
+    1 KSP Residual norm 3.435469078569e-17
+ 13 SNES Function norm 1.580416848299e-02
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.580416848299e-02
+    1 KSP Residual norm 4.353164634104e-17
+ 14 SNES Function norm 5.814028588441e-03
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.814028588441e-03
+    1 KSP Residual norm 4.688476599056e-17
+ 15 SNES Function norm 2.138861508000e-03
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.138861508000e-03
+    1 KSP Residual norm 1.659819326212e-18
+ 16 SNES Function norm 7.868430984736e-04
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 7.868430984736e-04
+    1 KSP Residual norm 1.762229896497e-18
+ 17 SNES Function norm 2.894633218628e-04
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.894633218628e-04
+    1 KSP Residual norm 5.843738621985e-19
+ 18 SNES Function norm 1.064875260943e-04
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.064875260943e-04
+    1 KSP Residual norm 4.437211031727e-19
+ 19 SNES Function norm 3.917449180706e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 3.917449180706e-05
+    1 KSP Residual norm 2.880044088636e-19
+ 20 SNES Function norm 1.441141034004e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.441141034004e-05
+    1 KSP Residual norm 2.929441843164e-19
+ 21 SNES Function norm 5.301582923979e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.301582923979e-06
+    1 KSP Residual norm 3.105375222673e-19
+ 22 SNES Function norm 1.950264467574e-06
+/home/jovyan/shared/examples/01_obstacle_problem/obstacle_pg.py:252: RuntimeWarning: overflow encountered in exp
+  rank_print(f"[DEBUG] Loop {k+1} | Max psi: {max_psi:.4f} | exp(psi) scale: {np.exp(max_psi):.2e}", msh.comm)
+  0 SNES Function norm 2.536790710480e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.536790710480e+00
+    1 KSP Residual norm 6.502750560636e-16
+  1 SNES Function norm 4.284254402772e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 4.284254402772e-05
+    1 KSP Residual norm 8.272118958539e-18
+  2 SNES Function norm 1.576120516081e-05
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 1.576120516081e-05
+    1 KSP Residual norm 1.401184116195e-18
+  3 SNES Function norm 5.798011929391e-06
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 5.798011929391e-06
+    1 KSP Residual norm 7.879230468679e-19
+  4 SNES Function norm 2.132781678991e-06
+  0 SNES Function norm 2.540193094591e+00
+    Residual norms for obstacle_ solve.
+    0 KSP Residual norm 2.540193094591e+00
+    1 KSP Residual norm 6.480616214487e-16
+  1 SNES Function norm 7.868933094086e-07
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+This is Ipopt version 3.14.19, running with linear solver MUMPS 5.8.1.
+
+Number of nonzeros in equality constraint Jacobian...:        0
+Number of nonzeros in inequality constraint Jacobian.:        0
+Number of nonzeros in Lagrangian Hessian.............:  1264477
+
+Total number of variables............................:   203069
+                     variables with only lower bounds:   203069
+                variables with lower and upper bounds:        0
+                     variables with only upper bounds:        0
+Total number of equality constraints.................:        0
+Total number of inequality constraints...............:        0
+        inequality constraints with only lower bounds:        0
+   inequality constraints with lower and upper bounds:        0
+        inequality constraints with only upper bounds:        0
+
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+   0  0.0000000e+00 0.00e+00 1.00e+00  -1.0 0.00e+00    -  0.00e+00 0.00e+00   0
+   1  5.3691893e+00 0.00e+00 5.79e-02  -1.0 1.12e-01    -  9.45e-01 1.00e+00f  1
+   2  2.9575374e+01 0.00e+00 2.58e-03  -1.7 3.62e-01    -  9.89e-01 1.00e+00f  1
+   3  1.6481788e+02 0.00e+00 5.02e-02  -2.5 4.18e+00    -  4.59e-01 1.00e+00f  1
+   4  1.4966492e+02 0.00e+00 2.83e-08  -2.5 1.13e+00    -  1.00e+00 1.00e+00f  1
+   5  3.3701548e+01 0.00e+00 1.50e-09  -3.8 3.18e+00    -  1.00e+00 1.00e+00f  1
+   6  7.8234421e+00 0.00e+00 1.85e-11  -5.7 1.47e+00    -  1.00e+00 1.00e+00f  1
+   7  2.0366127e+00 0.00e+00 1.85e-11  -5.7 6.39e-01    -  1.00e+00 1.00e+00f  1
+   8  5.4772694e-01 0.00e+00 1.85e-11  -5.7 2.98e-01    -  1.00e+00 1.00e+00f  1
+   9  9.7049139e-02 0.00e+00 9.09e-13  -7.0 1.50e-01    -  1.00e+00 1.00e+00f  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  10 -2.4879604e-02 0.00e+00 9.09e-13  -7.0 5.38e-02    -  1.00e+00 1.00e+00f  1
+
+Number of Iterations....: 10
+
+                                   (scaled)                 (unscaled)
+Objective...............:  -2.4879603559518217e-02   -2.4879603559518217e-02
+Dual infeasibility......:   9.0921229598883403e-13    9.0921229598883403e-13
+Constraint violation....:   0.0000000000000000e+00    0.0000000000000000e+00
+Variable bound violation:   0.0000000000000000e+00    0.0000000000000000e+00
+Complementarity.........:   9.2811749916076782e-07    9.2811749916076782e-07
+Overall NLP error.......:   9.2811749916076782e-07    9.2811749916076782e-07
+
+
+Number of objective function evaluations             = 11
+Number of objective gradient evaluations             = 11
+Number of equality constraint evaluations            = 0
+Number of inequality constraint evaluations          = 0
+Number of equality constraint Jacobian evaluations   = 0
+Number of inequality constraint Jacobian evaluations = 0
+Number of Lagrangian Hessian evaluations             = 1
+Total seconds in IPOPT                               = 5.754
+
+EXIT: Optimal Solution Found.
+This is Ipopt version 3.14.19, running with linear solver MUMPS 5.8.1.
+
+Number of nonzeros in equality constraint Jacobian...:        0
+Number of nonzeros in inequality constraint Jacobian.:        0
+Number of nonzeros in Lagrangian Hessian.............:        0
+
+Total number of variables............................:   203069
+                     variables with only lower bounds:   203069
+                variables with lower and upper bounds:        0
+                     variables with only upper bounds:        0
+Total number of equality constraints.................:        0
+Total number of inequality constraints...............:        0
+        inequality constraints with only lower bounds:        0
+   inequality constraints with lower and upper bounds:        0
+        inequality constraints with only upper bounds:        0
+
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+   0  0.0000000e+00 0.00e+00 1.00e+00   0.0 0.00e+00    -  0.00e+00 0.00e+00   0
+   1  1.9164508e+01 0.00e+00 1.64e-01  -1.3 5.10e-02    -  9.95e-01 1.00e+00f  1
+   2  4.1917036e+03 0.00e+00 4.13e+00  -1.3 1.39e+00    -  5.01e-01 1.00e+00f  1
+   3  5.6576786e+03 0.00e+00 6.23e+00  -1.3 2.76e+00    -  5.46e-01 5.00e-01f  2
+   4  3.9658620e+03 0.00e+00 1.02e+01  -1.3 7.09e+00    -  6.32e-01 1.84e-01f  1
+   5  2.1445886e+03 0.00e+00 1.90e+01  -1.3 3.98e+00    -  9.85e-03 6.44e-01f  1
+   6  1.6395853e+03 0.00e+00 4.73e+00  -1.3 1.73e+01    -  6.54e-03 1.16e-01f  1
+   7  1.6970659e+03 0.00e+00 7.91e+00  -1.3 2.56e+00    -  1.00e+00 1.00e+00f  1
+   8  1.9376487e+03 0.00e+00 1.26e+01  -1.3 1.92e+00    -  4.66e-01 1.00e+00f  1
+   9  1.9284332e+03 0.00e+00 1.85e+01  -1.3 2.67e+00    -  2.89e-01 7.16e-01f  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  10  1.6581426e+03 0.00e+00 1.09e+01  -1.3 3.47e+00    -  3.63e-01 3.06e-01f  2
+  11  1.7864250e+03 0.00e+00 1.26e+01  -1.3 1.50e+00    -  1.10e-01 9.52e-01f  1
+  12  1.6077902e+03 0.00e+00 1.79e+01  -1.3 3.00e+00    -  8.15e-01 9.10e-01f  1
+  13  1.5072519e+03 0.00e+00 7.38e+00  -1.3 3.44e+00    -  4.60e-02 5.00e-01f  2
+  14  1.5875573e+03 0.00e+00 1.15e+01  -1.3 4.62e+00    -  4.57e-01 4.60e-01f  2
+  15  1.5752046e+03 0.00e+00 8.39e+00  -1.3 7.08e+00    -  3.49e-01 1.64e-01f  2
+  16  1.7221577e+03 0.00e+00 1.21e+01  -1.3 7.85e+00    -  2.93e-01 2.10e-01f  1
+  17  1.9084685e+03 0.00e+00 1.02e+01  -1.3 8.41e+00    -  9.65e-02 2.09e-01f  1
+  18  1.8205265e+03 0.00e+00 1.02e+01  -1.3 8.98e+00    -  8.69e-02 3.93e-02f  1
+  19  1.7303006e+03 0.00e+00 8.12e+00  -1.3 1.89e+01    -  3.73e-02 9.70e-02f  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  20  1.7065917e+03 0.00e+00 8.00e+00  -1.3 2.48e+01    -  7.42e-02 5.23e-02f  3
+  21  1.8442188e+03 0.00e+00 9.86e+00  -1.3 1.31e+01    -  6.56e-02 1.50e-01f  3
+  22  1.8088230e+03 0.00e+00 5.96e+00  -1.3 2.01e+01    -  2.54e-01 5.23e-02f  2
+  23  1.9629389e+03 0.00e+00 1.24e+01  -1.3 1.24e+01    -  1.40e-01 1.41e-01f  2
+  24  2.2147359e+03 0.00e+00 1.31e+01  -1.3 2.38e+01    -  5.51e-02 9.59e-02f  2
+  25  2.0753622e+03 0.00e+00 9.66e+00  -1.3 1.57e+01    -  1.59e-01 7.93e-02f  3
+  26  2.2303087e+03 0.00e+00 1.83e+01  -1.3 2.68e+01    -  7.46e-02 1.02e-01f  1
+  27  2.1575084e+03 0.00e+00 1.22e+01  -1.3 1.06e+01    -  4.29e-02 1.72e-01f  2
+  28  2.0335730e+03 0.00e+00 4.24e+00  -1.3 1.26e+01    -  4.14e-01 1.10e-01f  3
+  29  2.0348644e+03 0.00e+00 1.44e+01  -1.3 1.17e+01    -  2.81e-01 1.48e-01f  2
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  30  1.8213319e+03 0.00e+00 9.68e+00  -1.3 4.51e+00    -  3.09e-01 5.00e-01f  2
+  31  1.6333457e+03 0.00e+00 5.69e+00  -1.3 2.28e+00    -  1.00e+00 5.00e-01f  2
+  32  1.5557812e+03 0.00e+00 4.52e+00  -1.3 9.14e-01    -  1.00e+00 1.00e+00f  1
+  33  1.6093099e+03 0.00e+00 9.45e+00  -1.3 2.97e+00    -  1.00e+00 4.56e-01f  2
+  34  1.6854365e+03 0.00e+00 5.92e+00  -1.3 4.63e+00    -  2.92e-01 2.47e-01f  2
+  35  1.6177006e+03 0.00e+00 4.29e+00  -1.3 6.11e+00    -  5.66e-01 1.82e-01f  3
+  36  1.7217965e+03 0.00e+00 1.36e+01  -1.3 2.33e+01    -  1.41e-01 8.15e-02f  2
+  37  1.6708183e+03 0.00e+00 9.51e+00  -1.3 3.92e+01    -  1.18e-01 3.55e-02f  3
+  38  1.6643146e+03 0.00e+00 8.97e+00  -1.3 1.99e+01    -  2.86e-01 5.73e-02f  3
+  39  1.6594490e+03 0.00e+00 1.17e+01  -1.3 1.47e+01    -  2.50e-01 1.17e-01f  2
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  40  1.8782025e+03 0.00e+00 1.36e+01  -1.3 1.93e+01    -  4.15e-01 1.25e-01f  2
+  41  2.0936917e+03 0.00e+00 1.24e+01  -1.3 2.77e+01    -  9.07e-02 6.84e-02f  2
+  42  2.0259940e+03 0.00e+00 9.91e+00  -1.3 4.68e+01    -  6.31e-02 4.04e-02f  2
+  43  4.8335591e+03 0.00e+00 3.65e+01  -1.3 1.44e+01    -  8.92e-02 3.88e-01w  1
+  44  7.9872243e+03 0.00e+00 5.29e+01  -1.3 2.26e+01    -  1.90e-01 3.19e-01w  1
+  45  5.5119558e+03 0.00e+00 2.01e+01  -1.3 1.78e+01    -  5.61e-02 4.09e-01w  1
+  46  2.4105853e+03 0.00e+00 2.71e+01  -1.3 4.41e+00    -  8.71e-03 1.00e+00f  1
+  47  2.0416014e+03 0.00e+00 1.37e+01  -1.3 2.94e+01    -  2.74e-01 1.18e-01f  2
+  48  1.7561164e+03 0.00e+00 2.10e+01  -1.3 2.93e+00    -  4.34e-01 1.00e+00f  1
+  49  1.4314893e+03 0.00e+00 1.03e+01  -1.3 5.31e+00    -  4.33e-01 5.00e-01f  2
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  50  1.2809896e+03 0.00e+00 5.75e+00  -1.3 3.25e+00    -  1.00e+00 5.00e-01f  2
+  51  1.1763306e+03 0.00e+00 2.41e+00  -1.3 8.18e-01    -  1.00e+00 1.00e+00f  1
+  52  1.1576053e+03 0.00e+00 2.04e+00  -1.3 1.35e+00    -  1.00e+00 2.50e-01f  3
+  53  1.1333319e+03 0.00e+00 1.16e+00  -1.3 3.19e-01    -  1.00e+00 1.00e+00f  1
+  54  1.1184760e+03 0.00e+00 3.39e+00  -1.3 2.03e+00    -  1.00e+00 2.50e-01f  3
+  55  1.1041674e+03 0.00e+00 3.38e+00  -1.3 4.36e+00    -  5.86e-01 1.15e-01f  4
+  56  1.0858389e+03 0.00e+00 5.16e+00  -1.3 1.98e+00    -  1.00e+00 2.50e-01f  3
+  57  1.0404885e+03 0.00e+00 4.77e+00  -1.3 4.65e+00    -  5.34e-01 1.48e-01f  3
+  58  1.0740008e+03 0.00e+00 7.67e+00  -1.3 1.22e+01    -  3.98e-01 1.00e-01f  3
+  59  1.0608460e+03 0.00e+00 5.32e+00  -1.3 7.06e+00    -  4.89e-01 6.81e-02f  4
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  60  1.0243798e+03 0.00e+00 4.23e+00  -1.3 2.12e+00    -  1.00e+00 2.50e-01f  3
+  61  9.6112655e+02 0.00e+00 3.02e+00  -1.3 5.86e-01    -  1.00e+00 1.00e+00f  1
+  62  9.5072474e+02 0.00e+00 2.56e+00  -1.3 2.64e+00    -  1.00e+00 1.25e-01f  4
+  63  9.4245368e+02 0.00e+00 2.69e+00  -1.3 2.21e-01    -  1.00e+00 1.00e+00f  1
+  64  9.6457696e+02 0.00e+00 4.83e+00  -1.3 1.25e+01    -  4.65e-01 5.93e-02f  4
+  65  9.7499858e+02 0.00e+00 5.45e+00  -1.3 1.33e+01    -  3.57e-01 5.57e-02f  4
+  66  9.8795230e+02 0.00e+00 4.85e+00  -1.3 2.34e+00    -  1.00e+00 5.00e-01f  2
+  67  9.9847172e+02 0.00e+00 3.21e+00  -1.3 1.58e+00    -  1.00e+00 5.00e-01f  2
+  68  1.0051529e+03 0.00e+00 6.77e+00  -1.3 3.50e+00    -  6.49e-01 2.21e-01f  3
+  69  1.0143497e+03 0.00e+00 4.64e+00  -1.3 6.78e+00    -  1.00e+00 1.25e-01f  4
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  70  9.9436498e+02 0.00e+00 5.60e+00  -1.3 1.62e+00    -  1.00e+00 5.00e-01f  2
+  71  9.5068197e+02 0.00e+00 6.02e+00  -1.3 7.99e-01    -  1.00e+00 1.00e+00f  1
+  72  9.4162286e+02 0.00e+00 3.95e+00  -1.3 8.96e-01    -  1.00e+00 1.00e+00f  1
+  73  9.4822437e+02 0.00e+00 3.24e+00  -1.3 1.06e+00    -  1.00e+00 5.00e-01f  2
+  74  9.5932624e+02 0.00e+00 2.01e+00  -1.3 3.33e+00    -  1.00e+00 1.25e-01f  4
+  75  1.0056461e+03 0.00e+00 5.62e+00  -1.3 5.09e+00    -  8.26e-01 1.19e-01f  4
+  76  1.0326453e+03 0.00e+00 5.97e+00  -1.3 7.38e+00    -  1.00e+00 1.07e-01f  4
+  77  1.0365089e+03 0.00e+00 6.09e+00  -1.3 1.25e+01    -  8.97e-01 4.06e-02f  5
+  78  1.0992021e+03 0.00e+00 6.65e+00  -1.3 7.54e+00    -  4.48e-01 8.91e-02f  4
+  79  1.1692667e+03 0.00e+00 5.10e+00  -1.3 1.59e+01    -  4.22e-01 6.28e-02f  4
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  80  1.2069154e+03 0.00e+00 8.68e+00  -1.3 1.14e+01    -  8.28e-01 7.32e-02f  3
+  81  1.3303789e+03 0.00e+00 7.03e+00  -1.3 9.02e+00    -  2.34e-01 1.77e-01f  3
+  82  1.3801081e+03 0.00e+00 6.42e+00  -1.3 4.29e+01    -  1.03e-01 2.92e-02f  3
+  83  1.2433421e+04 0.00e+00 1.06e+02  -1.3 1.10e+01    -  4.81e-01 1.00e+00w  1
+  84  1.0218941e+04 0.00e+00 4.18e+01  -1.3 1.80e+01    -  5.24e-01 5.34e-01w  1
+  85  3.6328872e+03 0.00e+00 1.65e+01  -1.3 1.20e+01    -  1.83e-02 4.67e-01w  1
+  86  1.4607726e+03 0.00e+00 8.67e+00  -1.3 1.45e+01    -  4.81e-01 1.25e-01f  3
+  87  1.4135380e+03 0.00e+00 6.75e+00  -1.3 4.74e+01    -  1.60e-01 1.71e-02f  4
+  88  1.3630638e+03 0.00e+00 4.83e+00  -1.3 1.18e+01    -  4.00e-01 9.40e-02f  3
+  89  1.3429481e+03 0.00e+00 7.03e+00  -1.3 5.82e+00    -  5.05e-01 1.93e-01f  3
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+  90  1.3304050e+03 0.00e+00 5.83e+00  -1.3 3.40e+00    -  1.00e+00 2.50e-01f  3
+  91  1.3507685e+03 0.00e+00 3.36e+00  -1.3 1.86e+01    -  5.06e-01 4.78e-02f  4
+  92  1.3675046e+03 0.00e+00 4.05e+00  -1.3 1.61e+01    -  3.91e-01 4.11e-02f  4
+  93  1.4507863e+03 0.00e+00 8.92e+00  -1.3 5.62e+00    -  1.00e+00 2.14e-01f  3
+  94  1.5193117e+03 0.00e+00 6.94e+00  -1.3 1.44e+01    -  3.83e-01 7.50e-02f  3
+  95  1.5629998e+03 0.00e+00 6.03e+00  -1.3 4.63e+01    -  2.27e-01 3.06e-02f  4
+  96  3.2356623e+03 0.00e+00 3.89e+01  -1.3 4.11e+01    -  1.06e-01 9.80e-02w  1
+  97  4.9106340e+03 0.00e+00 2.85e+01  -1.3 4.44e+01    -  4.16e-03 1.11e-01w  1
+  98  8.5108963e+03 0.00e+00 5.70e+01  -1.3 3.41e+01    -  1.35e-01 2.21e-01w  1
+  99  1.5921670e+03 0.00e+00 8.52e+00  -1.3 2.75e+01    -  1.06e-01 2.45e-02f  2
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 100  1.5360037e+03 0.00e+00 9.91e+00  -1.3 7.78e+01    -  1.25e-01 1.05e-02f  4
+ 101  1.4312463e+03 0.00e+00 7.08e+00  -1.3 2.02e+00    -  1.00e+00 5.00e-01f  2
+ 102  1.3890769e+03 0.00e+00 3.39e+00  -1.3 7.79e+00    -  1.00e+00 1.25e-01f  4
+ 103  1.4011409e+03 0.00e+00 5.80e+00  -1.3 2.26e+00    -  1.00e+00 5.00e-01f  2
+ 104  1.4356216e+03 0.00e+00 7.67e+00  -1.3 1.30e+01    -  8.87e-01 5.63e-02f  4
+ 105  1.5377152e+03 0.00e+00 4.83e+00  -1.3 2.57e+01    -  4.26e-01 4.51e-02f  3
+ 106  1.6393565e+03 0.00e+00 1.16e+01  -1.3 4.34e+01    -  1.90e-01 3.25e-02f  4
+ 107  1.7500520e+03 0.00e+00 7.39e+00  -1.3 3.09e+01    -  3.19e-01 4.12e-02f  3
+ 108  1.7763725e+03 0.00e+00 8.27e+00  -1.3 4.28e+01    -  2.17e-01 1.41e-02f  4
+ 109  1.8639304e+04 0.00e+00 1.13e+02  -1.3 4.87e+01    -  1.45e-01 2.49e-01w  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 110  2.0295433e+04 0.00e+00 9.09e+01  -1.3 1.14e+02    -  6.38e-03 5.25e-02w  1
+ 111  1.8162417e+04 0.00e+00 7.64e+01  -1.3 6.46e+01    -  6.03e-03 4.27e-02w  1
+ 112  1.9159573e+03 0.00e+00 9.47e+00  -1.3 2.35e+01    -  1.45e-01 3.12e-02f  3
+ 113  1.8790496e+03 0.00e+00 1.45e+01  -1.3 4.55e+02    -  1.39e-02 3.42e-03f  4
+ 114  1.5980534e+03 0.00e+00 4.64e+00  -1.3 1.48e+00    -  1.00e+00 1.00e+00f  1
+ 115  1.5931845e+03 0.00e+00 5.05e+00  -1.3 9.29e+00    -  8.42e-01 1.04e-01f  3
+ 116  1.5916607e+03 0.00e+00 3.74e+00  -1.3 8.61e-01    -  1.00e+00 1.00e+00f  1
+ 117  1.5834689e+03 0.00e+00 5.25e+00  -1.3 1.66e+01    -  1.92e-01 4.96e-02f  4
+ 118  1.5960755e+03 0.00e+00 6.65e+00  -1.3 1.49e+01    -  3.08e-01 4.70e-02f  4
+ 119  1.6065074e+03 0.00e+00 7.53e+00  -1.3 3.00e+00    -  6.76e-01 2.02e-01f  3
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 120  1.5873687e+03 0.00e+00 6.97e+00  -1.3 3.35e+00    -  4.67e-01 1.57e-01f  3
+ 121  1.6010708e+03 0.00e+00 8.95e+00  -1.3 8.70e+00    -  6.59e-01 1.19e-01f  4
+ 122  1.6164044e+03 0.00e+00 4.76e+00  -1.3 1.50e+01    -  2.26e-01 5.36e-02f  3
+ 123  1.6223800e+03 0.00e+00 5.01e+00  -1.3 1.95e+01    -  2.17e-01 2.75e-02f  4
+ 124  1.6391373e+03 0.00e+00 4.56e+00  -1.3 8.61e+00    -  3.40e-01 8.10e-02f  4
+ 125  1.6782584e+03 0.00e+00 6.01e+00  -1.3 8.55e+00    -  1.00e+00 1.22e-01f  4
+ 126  1.6574918e+03 0.00e+00 6.22e+00  -1.3 5.76e+00    -  8.00e-01 1.25e-01f  4
+ 127  8.1854595e+03 0.00e+00 6.66e+01  -1.3 6.69e+00    -  1.00e+00 1.00e+00w  1
+ 128  7.8749452e+03 0.00e+00 3.01e+01  -1.3 1.35e+01    -  4.18e-01 6.43e-01w  1
+ 129  5.1682549e+03 0.00e+00 2.49e+01  -1.3 3.10e+01    -  5.37e-03 1.69e-01w  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 130  1.6561323e+03 0.00e+00 5.05e+00  -1.3 9.78e+00    -  1.00e+00 1.25e-01f  3
+ 131  1.6749961e+03 0.00e+00 7.81e+00  -1.3 4.15e+01    -  1.43e-01 2.21e-02f  4
+ 132  1.6889381e+03 0.00e+00 6.94e+00  -1.3 4.53e+00    -  1.00e+00 2.50e-01f  3
+ 133  1.7386957e+03 0.00e+00 7.10e+00  -1.3 5.61e+00    -  7.46e-01 2.15e-01f  3
+ 134  1.7162181e+03 0.00e+00 3.92e+00  -1.3 8.32e+00    -  3.07e-01 7.92e-02f  4
+ 135  1.7339473e+03 0.00e+00 5.93e+00  -1.3 7.87e+00    -  8.24e-01 1.01e-01f  4
+ 136  1.7326316e+03 0.00e+00 5.17e+00  -1.3 1.19e+01    -  5.35e-01 3.86e-02f  4
+ 137  1.7753050e+03 0.00e+00 6.77e+00  -1.3 1.47e+01    -  3.13e-01 7.08e-02f  3
+ 138  1.8942902e+03 0.00e+00 6.78e+00  -1.3 2.35e+01    -  1.79e-01 4.51e-02f  3
+ 139  1.9268089e+03 0.00e+00 7.33e+00  -1.3 3.68e+01    -  8.66e-02 2.26e-02f  4
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 140  1.0456602e+04 0.00e+00 8.30e+01  -1.3 2.18e+01    -  3.38e-01 3.63e-01w  1
+ 141  5.7574165e+03 0.00e+00 4.09e+01  -1.3 1.03e+01    -  1.00e+00 1.00e+00w  1
+ 142  2.0601497e+03 0.00e+00 6.94e+00  -1.3 4.07e+00    -  7.61e-01 1.00e+00f  1
+ 143  1.9207068e+03 0.00e+00 7.89e+00  -1.3 1.65e+01    -  3.31e-01 8.69e-02f  3
+ 144  1.8444338e+03 0.00e+00 5.17e+00  -1.3 4.12e+00    -  1.00e+00 2.50e-01f  3
+ 145  1.8001548e+03 0.00e+00 3.73e+00  -1.3 5.36e+00    -  4.88e-01 9.67e-02f  4
+ 146  1.7796347e+03 0.00e+00 3.98e+00  -1.3 2.60e+00    -  1.00e+00 2.50e-01f  3
+ 147  1.7757477e+03 0.00e+00 1.68e+00  -1.3 4.24e-01    -  1.00e+00 1.00e+00f  1
+ 148  1.7764725e+03 0.00e+00 1.65e+00  -1.3 4.75e+00    -  1.00e+00 6.25e-02f  5
+ 149  1.7815507e+03 0.00e+00 2.26e+00  -1.3 6.82e-01    -  1.00e+00 5.00e-01f  2
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 150  1.7925713e+03 0.00e+00 3.72e+00  -1.3 6.22e+00    -  1.00e+00 1.01e-01f  4
+ 151  1.8332508e+03 0.00e+00 5.01e+00  -1.3 1.51e+01    -  7.10e-01 5.09e-02f  5
+ 152  1.8529446e+03 0.00e+00 2.98e+00  -1.3 9.09e+00    -  4.91e-01 6.25e-02f  5
+ 153  1.8757673e+03 0.00e+00 3.19e+00  -1.3 4.60e+00    -  1.00e+00 1.05e-01f  4
+ 154  1.9312131e+03 0.00e+00 8.84e+00  -1.3 8.23e+00    -  3.49e-01 1.25e-01f  3
+ 155  2.0069382e+03 0.00e+00 4.26e+00  -1.3 1.25e+01    -  4.77e-01 8.02e-02f  3
+ 156  2.0388618e+03 0.00e+00 4.40e+00  -1.3 1.66e+01    -  2.79e-01 4.43e-02f  4
+ 157  2.0317389e+03 0.00e+00 3.70e+00  -1.3 7.46e+00    -  9.88e-01 6.25e-02f  5
+ 158  7.9901203e+03 0.00e+00 7.06e+01  -1.3 7.23e+00    -  9.94e-01 1.00e+00w  1
+ 159  2.5764760e+04 0.00e+00 8.62e+01  -1.3 1.94e+01    -  2.74e-01 6.67e-01w  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 160  1.6248393e+04 0.00e+00 8.88e+01  -1.3 2.30e+01    -  2.90e-01 8.04e-01w  1
+ 161  2.0730845e+03 0.00e+00 5.93e+00  -1.3 4.39e+01    -  9.94e-01 1.25e-01f  3
+ 162  2.0529382e+03 0.00e+00 1.16e+01  -1.3 3.51e+00    -  1.00e+00 2.50e-01f  3
+ 163  1.9975394e+03 0.00e+00 3.81e+00  -1.3 4.72e+00    -  1.00e+00 2.50e-01f  3
+ 164  1.9689356e+03 0.00e+00 4.01e+00  -1.3 1.54e+00    -  1.00e+00 5.00e-01f  2
+ 165  1.9739396e+03 0.00e+00 3.24e+00  -1.3 5.11e+00    -  1.00e+00 1.25e-01f  4
+ 166  1.9770812e+03 0.00e+00 2.65e+00  -1.3 1.81e+00    -  1.00e+00 2.50e-01f  3
+ 167  1.9899754e+03 0.00e+00 4.09e+00  -1.3 3.62e+00    -  1.00e+00 1.25e-01f  4
+ 168  1.9993337e+03 0.00e+00 2.14e+00  -1.3 2.43e+00    -  1.00e+00 1.25e-01f  4
+ 169  2.0191803e+03 0.00e+00 3.27e+00  -1.3 3.23e+00    -  1.00e+00 1.25e-01f  4
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 170  2.0450339e+03 0.00e+00 4.59e+00  -1.3 2.49e+01    -  3.41e-01 2.61e-02f  5
+ 171  4.3934984e+04 0.00e+00 1.16e+02  -1.3 1.33e+01    -  5.06e-01 1.00e+00w  1
+ 172  3.2026098e+04 0.00e+00 1.57e+02  -1.3 3.66e+01    -  9.64e-02 5.23e-01w  1
+ 173  3.2634191e+04 0.00e+00 1.12e+02  -1.3 6.69e+02    -  8.92e-04 3.08e-02w  1
+ 174  2.0803178e+03 0.00e+00 4.70e+00  -1.3 2.86e+01    -  5.06e-01 3.12e-02f  5
+ 175  2.1004643e+03 0.00e+00 5.45e+00  -1.3 8.37e+01    -  6.81e-02 6.61e-03f  5
+ 176  2.1031355e+03 0.00e+00 5.54e+00  -1.3 8.74e+00    -  1.00e+00 6.25e-02f  5
+ 177  2.1090238e+03 0.00e+00 4.86e+00  -1.3 1.19e+01    -  5.13e-01 5.35e-02f  5
+ 178  2.1758340e+03 0.00e+00 3.47e+00  -1.3 3.14e+00    -  1.00e+00 2.50e-01f  3
+ 179  2.1760327e+03 0.00e+00 5.20e+00  -1.3 1.29e+02    -  6.52e-02 5.37e-03f  4
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 180  2.2883944e+03 0.00e+00 3.54e+00  -1.3 2.94e+00    -  1.00e+00 2.50e-01f  3
+ 181  2.2965950e+03 0.00e+00 3.22e+00  -1.3 1.02e+02    -  1.06e-01 3.72e-03f  5
+ 182  2.3657130e+03 0.00e+00 3.65e+00  -1.3 8.72e+00    -  4.45e-01 6.53e-02f  4
+ 183  2.3700513e+03 0.00e+00 3.46e+00  -1.3 8.45e+01    -  1.18e-01 3.62e-03f  5
+ 184  7.3162605e+03 0.00e+00 5.91e+01  -1.3 6.83e+00    -  5.59e-01 1.00e+00w  1
+ 185  1.5294269e+04 0.00e+00 6.48e+01  -1.3 5.90e+01    -  4.76e-02 1.31e-01w  1
+ 186  2.6132534e+03 0.00e+00 1.08e+01  -1.3 7.72e+00    -  1.00e+00 1.00e+00w  1
+ 187  2.4136767e+03 0.00e+00 1.60e+00  -1.3 2.06e+02    -  5.59e-01 6.25e-02f  4
+ 188  2.4619610e+03 0.00e+00 6.47e+00  -1.3 1.52e+01    -  2.84e-01 5.37e-02f  4
+ 189  2.4709866e+03 0.00e+00 6.39e+00  -1.3 1.06e+01    -  3.65e-01 3.35e-02f  5
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 190  2.4923219e+03 0.00e+00 5.98e+00  -1.3 7.89e+00    -  7.20e-01 4.00e-02f  5
+ 191  2.5243334e+03 0.00e+00 5.61e+00  -1.3 2.02e+01    -  2.79e-01 3.10e-02f  4
+ 192  2.5515144e+03 0.00e+00 2.34e+00  -1.3 2.03e+01    -  5.91e-01 2.60e-02f  5
+ 193  2.5625781e+03 0.00e+00 4.13e+00  -1.3 3.81e+01    -  2.44e-01 9.56e-03f  5
+ 194  2.5958314e+03 0.00e+00 4.53e+00  -1.3 3.29e+01    -  1.46e-01 2.40e-02f  5
+ 195  2.5737853e+03 0.00e+00 4.82e+00  -1.3 1.29e+01    -  1.00e+00 3.42e-02f  5
+ 196  2.5743777e+03 0.00e+00 4.74e+00  -1.3 2.50e+00    -  1.00e+00 2.50e-01f  3
+ 197  4.2098653e+03 0.00e+00 2.45e+01  -1.3 5.61e+00    -  1.00e+00 9.02e-01w  1
+ 198  1.0569386e+04 0.00e+00 9.10e+01  -1.3 1.01e+01    -  5.20e-01 8.43e-01w  1
+ 199  2.6975741e+03 0.00e+00 1.13e+01  -1.3 8.61e+00    -  3.72e-02 1.00e+00w  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 200  2.6152100e+03 0.00e+00 3.72e+00  -1.3 1.58e+01    -  1.00e+00 2.25e-01f  2
+ 201  2.6020304e+03 0.00e+00 5.85e+00  -1.3 1.08e+00    -  1.00e+00 1.00e+00f  1
+ 202  2.5733689e+03 0.00e+00 5.15e+00  -1.3 1.68e+00    -  1.00e+00 5.00e-01f  2
+ 203  2.5694504e+03 0.00e+00 2.78e+00  -1.3 2.72e+00    -  1.00e+00 2.50e-01f  3
+ 204  2.5646475e+03 0.00e+00 4.81e+00  -1.3 1.39e+00    -  1.00e+00 5.00e-01f  2
+ 205  2.5343389e+03 0.00e+00 6.90e-01  -1.3 5.06e-01    -  1.00e+00 1.00e+00f  1
+ 206  2.5355239e+03 0.00e+00 1.62e+00  -1.3 2.29e-01    -  1.00e+00 1.00e+00f  1
+ 207  2.5337195e+03 0.00e+00 1.06e+00  -1.3 2.41e-01    -  1.00e+00 1.00e+00f  1
+ 208  2.5406799e+03 0.00e+00 1.80e+00  -1.3 2.42e+00    -  1.00e+00 1.25e-01f  4
+ 209  2.5433594e+03 0.00e+00 1.49e+00  -1.3 4.18e+00    -  8.30e-01 6.25e-02f  5
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 210  2.5458121e+03 0.00e+00 2.15e+00  -1.3 2.07e+00    -  1.00e+00 1.25e-01f  4
+ 211  2.5470590e+03 0.00e+00 2.22e+00  -1.3 1.89e+00    -  1.00e+00 1.25e-01f  4
+ 212  2.5475260e+03 0.00e+00 3.61e+00  -1.3 4.73e+00    -  1.00e+00 6.25e-02f  5
+ 213  2.5750836e+03 0.00e+00 2.94e+00  -1.3 5.70e+00    -  1.00e+00 1.12e-01f  4
+ 214  2.5787206e+03 0.00e+00 1.87e+00  -1.3 1.40e+01    -  4.99e-01 2.19e-02f  5
+ 215  2.5850853e+03 0.00e+00 3.66e+00  -1.3 2.07e+00    -  1.00e+00 2.50e-01f  3
+ 216  2.5730860e+03 0.00e+00 1.82e+00  -1.3 1.63e+00    -  1.00e+00 2.50e-01f  3
+ 217  2.5610644e+03 0.00e+00 3.23e+00  -1.3 1.68e+00    -  1.00e+00 2.50e-01f  3
+ 218  2.6219651e+03 0.00e+00 7.65e+00  -1.3 1.30e+00    -  1.00e+00 1.00e+00w  1
+ 219  2.6084457e+03 0.00e+00 7.01e+00  -1.3 1.23e+00    -  1.00e+00 1.00e+00w  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 220  3.3193517e+03 0.00e+00 1.25e+01  -1.3 3.46e+00    -  1.00e+00 1.00e+00w  1
+ 221  2.5528863e+03 0.00e+00 2.95e+00  -1.3 6.39e+00    -  1.00e+00 5.00e-01f  1
+ 222  2.5528149e+03 0.00e+00 3.62e+00  -1.3 1.86e+00    -  1.00e+00 2.50e-01f  3
+ 223  2.5399758e+03 0.00e+00 1.90e+00  -1.3 1.97e+00    -  1.00e+00 2.50e-01f  3
+ 224  2.5319781e+03 0.00e+00 1.50e+00  -1.3 1.86e+00    -  1.00e+00 1.25e-01f  4
+ 225  2.5285644e+03 0.00e+00 1.19e+00  -1.3 2.09e-01    -  1.00e+00 1.00e+00f  1
+ 226  2.5326687e+03 0.00e+00 1.71e+00  -1.3 2.21e+00    -  1.00e+00 1.25e-01f  4
+ 227  2.5392207e+03 0.00e+00 1.59e+00  -1.3 1.67e+00    -  1.00e+00 1.25e-01f  4
+ 228  2.5432376e+03 0.00e+00 1.11e+00  -1.3 3.48e+00    -  1.00e+00 6.25e-02f  5
+ 229  2.5508041e+03 0.00e+00 2.54e+00  -1.3 5.38e+00    -  7.78e-01 6.25e-02f  5
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 230  2.5747696e+03 0.00e+00 2.20e+00  -1.3 2.29e+01    -  2.22e-01 1.92e-02f  5
+ 231  2.5839578e+03 0.00e+00 2.01e+00  -1.3 2.04e+01    -  3.69e-01 1.44e-02f  6
+ 232  2.6224511e+03 0.00e+00 4.64e+00  -1.3 9.62e+00    -  7.11e-01 5.85e-02f  4
+ 233  2.6486831e+03 0.00e+00 4.00e+00  -1.3 2.50e+01    -  5.70e-01 2.09e-02f  5
+ 234  2.6576507e+03 0.00e+00 3.01e+00  -1.3 3.74e+01    -  3.32e-01 1.22e-02f  6
+ 235  2.6663253e+03 0.00e+00 2.07e+00  -1.3 1.16e+01    -  4.02e-01 3.45e-02f  5
+ 236  9.6054128e+03 0.00e+00 6.90e+01  -1.3 8.36e+00    -  4.14e-01 8.42e-01w  1
+ 237  7.4438105e+03 0.00e+00 7.48e+01  -1.3 1.38e+01    -  1.16e-02 1.00e+00w  1
+ 238  6.1578595e+03 0.00e+00 4.86e+01  -1.3 8.74e+01    -  3.79e-02 7.00e-02w  1
+ 239  2.6751304e+03 0.00e+00 4.12e+00  -1.3 3.42e+01    -  4.14e-01 5.26e-02f  4
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 240  2.6561911e+03 0.00e+00 2.65e+00  -1.3 1.54e+01    -  2.71e-01 2.45e-02f  6
+ 241  2.6383329e+03 0.00e+00 3.80e+00  -1.3 9.30e+00    -  1.00e+00 3.12e-02f  6
+ 242  2.6237874e+03 0.00e+00 5.05e+00  -1.3 1.11e+01    -  9.16e-01 3.12e-02f  6
+ 243  2.6145340e+03 0.00e+00 4.12e+00  -1.3 1.76e+00    -  1.00e+00 2.50e-01f  3
+ 244  2.6099895e+03 0.00e+00 3.16e+00  -1.3 2.74e+00    -  1.00e+00 2.50e-01f  3
+ 245  2.5967762e+03 0.00e+00 1.95e+00  -1.3 9.12e-01    -  1.00e+00 5.00e-01f  2
+ 246  2.5923172e+03 0.00e+00 2.36e+00  -1.3 4.10e-01    -  1.00e+00 1.00e+00f  1
+ 247  2.5895272e+03 0.00e+00 1.54e+00  -1.3 3.40e-01    -  1.00e+00 1.00e+00f  1
+ 248  2.5856665e+03 0.00e+00 3.34e-01  -1.3 1.40e-01    -  1.00e+00 1.00e+00f  1
+ 249  2.5816428e+03 0.00e+00 2.47e+00  -2.0 3.09e-01    -  1.00e+00 1.00e+00f  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 250  2.5728230e+03 0.00e+00 3.24e+00  -2.0 1.12e+00    -  1.00e+00 5.00e-01f  2
+ 251  2.5590029e+03 0.00e+00 2.20e+00  -2.0 2.00e+00    -  1.00e+00 2.06e-01f  3
+ 252  2.5510015e+03 0.00e+00 2.19e+00  -2.0 9.14e-01    -  8.01e-01 2.50e-01f  3
+ 253  2.5425735e+03 0.00e+00 1.70e+00  -2.0 6.33e-01    -  1.00e+00 5.00e-01f  2
+ 254  2.5409919e+03 0.00e+00 2.96e+00  -2.0 4.25e-01    -  1.00e+00 1.00e+00f  1
+ 255  2.5307049e+03 0.00e+00 1.39e+00  -2.0 3.41e-01    -  1.00e+00 1.00e+00f  1
+ 256  2.5234714e+03 0.00e+00 1.65e+00  -2.0 6.09e-01    -  1.00e+00 5.00e-01f  2
+ 257  2.5204290e+03 0.00e+00 3.06e+00  -2.0 1.28e+00    -  1.00e+00 2.50e-01f  3
+ 258  2.5145361e+03 0.00e+00 2.35e+00  -2.0 7.90e-01    -  1.00e+00 5.00e-01f  2
+ 259  2.5101427e+03 0.00e+00 4.36e+00  -2.0 2.00e+00    -  6.15e-01 2.50e-01f  3
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 260  2.4991609e+03 0.00e+00 3.65e+00  -2.0 4.11e+00    -  9.64e-01 9.22e-02f  4
+ 261  2.4911867e+03 0.00e+00 4.99e+00  -2.0 9.36e-01    -  1.00e+00 2.50e-01f  3
+ 262  2.4771642e+03 0.00e+00 2.44e+00  -2.0 1.78e+00    -  1.00e+00 2.50e-01f  3
+ 263  2.4667471e+03 0.00e+00 2.11e+00  -2.0 1.25e+00    -  1.00e+00 2.50e-01f  3
+ 264  2.4599800e+03 0.00e+00 4.74e+00  -2.0 1.22e+00    -  1.00e+00 5.00e-01f  2
+ 265  2.4533664e+03 0.00e+00 2.68e+00  -2.0 1.61e+00    -  1.00e+00 2.50e-01f  3
+ 266  2.5809043e+03 0.00e+00 1.06e+01  -2.0 1.33e+00    -  8.48e-01 1.00e+00w  1
+ 267  4.8337279e+03 0.00e+00 4.48e+01  -2.0 5.33e+00    -  5.12e-01 9.74e-01w  1
+ 268  2.4986433e+03 0.00e+00 5.63e+00  -2.0 4.42e+00    -  3.97e-02 1.00e+00w  1
+ 269  2.4356102e+03 0.00e+00 1.09e+00  -2.0 5.18e+00    -  8.48e-01 2.50e-01f  2
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 270  2.4256288e+03 0.00e+00 2.50e+00  -2.0 1.08e+00    -  1.00e+00 2.50e-01f  3
+ 271  2.4080718e+03 0.00e+00 3.21e+00  -2.0 2.22e+00    -  9.73e-01 2.50e-01f  3
+ 272  2.3939989e+03 0.00e+00 2.39e+00  -2.0 1.08e+01    -  4.07e-01 3.54e-02f  4
+ 273  2.3854571e+03 0.00e+00 2.10e+00  -2.0 1.42e+01    -  3.57e-01 2.70e-02f  5
+ 274  2.3793794e+03 0.00e+00 1.60e+00  -2.0 2.10e+00    -  6.04e-01 1.25e-01f  4
+ 275  2.3756407e+03 0.00e+00 1.94e+00  -2.0 2.19e+00    -  1.00e+00 1.25e-01f  4
+ 276  2.3647229e+03 0.00e+00 1.69e+00  -2.0 3.66e-01    -  1.00e+00 1.00e+00f  1
+ 277  2.3620879e+03 0.00e+00 2.18e+00  -2.0 3.23e-01    -  1.00e+00 1.00e+00f  1
+ 278  2.3442241e+03 0.00e+00 8.11e-01  -2.0 2.79e-01    -  1.00e+00 1.00e+00f  1
+ 279  2.3400755e+03 0.00e+00 1.38e+00  -2.0 3.08e+00    -  1.00e+00 6.25e-02f  5
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 280  2.3367940e+03 0.00e+00 2.10e+00  -2.0 1.97e+00    -  1.00e+00 1.25e-01f  4
+ 281  2.3266498e+03 0.00e+00 2.06e+00  -2.0 1.84e+00    -  1.00e+00 2.50e-01f  3
+ 282  2.3133957e+03 0.00e+00 2.36e+00  -2.0 8.92e+00    -  3.70e-01 5.76e-02f  4
+ 283  2.2959190e+03 0.00e+00 1.87e+00  -2.0 1.16e+01    -  3.44e-01 3.82e-02f  4
+ 284  2.2833604e+03 0.00e+00 1.96e+00  -2.0 8.91e+00    -  2.93e-01 3.81e-02f  4
+ 285  2.2721128e+03 0.00e+00 1.95e+00  -2.0 1.06e+01    -  6.75e-01 4.23e-02f  4
+ 286  2.2448092e+03 0.00e+00 2.22e+00  -2.0 5.52e+00    -  1.00e+00 7.89e-02f  4
+ 287  2.2152700e+03 0.00e+00 3.12e+00  -2.0 1.85e+01    -  3.08e-01 2.86e-02f  4
+ 288  2.2019889e+03 0.00e+00 2.31e+00  -2.0 3.45e+01    -  4.04e-01 9.30e-03f  6
+ 289  2.8553212e+03 0.00e+00 2.15e+01  -2.0 6.71e+00    -  3.66e-01 3.99e-01w  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 290  3.1873150e+03 0.00e+00 2.30e+01  -2.0 3.63e+00    -  1.31e-01 1.00e+00w  1
+ 291  2.4439747e+03 0.00e+00 1.43e+01  -2.0 3.63e+00    -  6.77e-01 1.00e+00w  1
+ 292  2.1922203e+03 0.00e+00 2.18e+00  -2.0 1.13e+01    -  3.66e-01 4.98e-02f  3
+ 293  2.1813039e+03 0.00e+00 4.29e+00  -2.0 9.81e-01    -  1.00e+00 5.00e-01f  2
+ 294  2.1675248e+03 0.00e+00 3.35e+00  -2.0 1.28e+00    -  1.00e+00 5.00e-01f  2
+ 295  2.1586079e+03 0.00e+00 2.35e+00  -2.0 6.16e-01    -  1.00e+00 5.00e-01f  2
+ 296  2.1534802e+03 0.00e+00 1.45e+00  -2.0 3.87e-01    -  1.00e+00 1.00e+00f  1
+ 297  2.1468400e+03 0.00e+00 1.28e+00  -2.0 2.27e-01    -  1.00e+00 1.00e+00f  1
+ 298  2.1447782e+03 0.00e+00 2.53e+00  -2.0 6.48e-01    -  1.00e+00 5.00e-01f  2
+ 299  2.1414492e+03 0.00e+00 2.83e+00  -2.0 8.68e-01    -  1.00e+00 5.00e-01f  2
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 300  2.1330684e+03 0.00e+00 2.79e+00  -2.0 8.06e-01    -  1.00e+00 5.00e-01f  2
+ 301  2.1268623e+03 0.00e+00 3.95e+00  -2.0 8.95e-01    -  1.00e+00 5.00e-01f  2
+ 302  2.1203732e+03 0.00e+00 3.40e+00  -2.0 6.41e-01    -  1.00e+00 1.00e+00f  1
+ 303  2.1063494e+03 0.00e+00 1.17e+00  -2.0 3.67e-01    -  1.00e+00 1.00e+00f  1
+ 304  2.1039598e+03 0.00e+00 1.59e+00  -2.0 1.08e+00    -  1.00e+00 2.50e-01f  3
+ 305  2.1010128e+03 0.00e+00 2.00e+00  -2.0 5.47e-01    -  1.00e+00 5.00e-01f  2
+ 306  2.0958004e+03 0.00e+00 1.80e+00  -2.0 9.22e-01    -  1.00e+00 2.50e-01f  3
+ 307  2.0918671e+03 0.00e+00 1.78e+00  -2.0 1.28e+00    -  7.81e-01 2.50e-01f  3
+ 308  2.0874510e+03 0.00e+00 1.81e+00  -2.0 1.38e+00    -  1.00e+00 2.50e-01f  3
+ 309  2.0798814e+03 0.00e+00 1.69e+00  -2.0 1.16e+00    -  1.00e+00 2.50e-01f  3
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 310  2.0773802e+03 0.00e+00 1.94e+00  -2.0 1.41e+00    -  1.00e+00 2.50e-01f  3
+ 311  2.0717638e+03 0.00e+00 2.91e+00  -2.0 8.35e-01    -  1.00e+00 5.00e-01f  2
+ 312  2.0665087e+03 0.00e+00 1.22e+00  -2.0 2.00e+00    -  1.00e+00 1.25e-01f  4
+ 313  2.0625904e+03 0.00e+00 1.66e+00  -2.0 1.57e+00    -  1.00e+00 1.25e-01f  4
+ 314  2.3439918e+03 0.00e+00 1.33e+01  -2.0 1.59e+00    -  1.00e+00 1.00e+00w  1
+ 315  4.3678622e+03 0.00e+00 3.06e+01  -2.0 7.29e+00    -  4.01e-01 5.70e-01w  1
+ 316  4.8976931e+03 0.00e+00 3.41e+01  -2.0 1.48e+01    -  2.56e-02 3.77e-01w  1
+ 317  2.0540647e+03 0.00e+00 2.80e+00  -2.0 6.41e+00    -  1.00e+00 2.50e-01f  2
+ 318  2.0396552e+03 0.00e+00 3.26e+00  -2.0 1.46e+01    -  5.65e-01 3.42e-02f  5
+ 319  2.0305362e+03 0.00e+00 2.85e+00  -2.0 1.50e+01    -  2.75e-01 1.82e-02f  6
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 320  2.0252780e+03 0.00e+00 2.23e+00  -2.0 7.66e+00    -  4.84e-01 3.24e-02f  5
+ 321  2.0198330e+03 0.00e+00 3.18e+00  -2.0 3.91e+00    -  7.51e-01 1.04e-01f  4
+ 322  1.9912116e+03 0.00e+00 1.94e+00  -2.0 4.00e+00    -  4.50e-01 7.81e-02f  3
+ 323  1.9822675e+03 0.00e+00 2.46e+00  -2.0 4.94e+01    -  8.12e-02 7.41e-03f  5
+ 324  1.9756679e+03 0.00e+00 2.92e+00  -2.0 3.99e+00    -  7.45e-01 1.22e-01f  4
+ 325  1.9688516e+03 0.00e+00 3.10e+00  -2.0 4.38e+00    -  6.52e-01 9.25e-02f  4
+ 326  1.9541388e+03 0.00e+00 1.94e+00  -2.0 8.43e-01    -  1.00e+00 5.00e-01f  2
+ 327  2.0791567e+03 0.00e+00 1.09e+01  -2.0 1.51e+00    -  1.00e+00 1.00e+00w  1
+ 328  1.9537469e+03 0.00e+00 3.44e+00  -2.0 1.34e+00    -  1.00e+00 1.00e+00w  1
+ 329  1.9580504e+03 0.00e+00 4.69e+00  -2.0 7.31e-01    -  1.00e+00 1.00e+00w  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 330  1.9341257e+03 0.00e+00 1.28e+00  -2.0 5.31e-01    -  1.00e+00 1.00e+00f  1
+ 331  1.9308583e+03 0.00e+00 6.99e-01  -2.0 1.79e-01    -  1.00e+00 1.00e+00f  1
+ 332  1.9285863e+03 0.00e+00 7.67e-01  -2.0 1.47e-01    -  1.00e+00 1.00e+00f  1
+ 333  1.9230971e+03 0.00e+00 1.69e+00  -2.0 2.10e-01    -  1.00e+00 1.00e+00f  1
+ 334  1.9201760e+03 0.00e+00 1.64e+00  -2.0 1.94e+00    -  1.00e+00 1.25e-01f  4
+ 335  1.9145439e+03 0.00e+00 1.65e+00  -2.0 4.68e-01    -  1.00e+00 5.00e-01f  2
+ 336  1.9069437e+03 0.00e+00 2.34e+00  -2.0 7.83e-01    -  1.00e+00 5.00e-01f  2
+ 337  1.9001096e+03 0.00e+00 1.59e+00  -2.0 2.42e+00    -  9.07e-01 1.19e-01f  3
+ 338  1.8961194e+03 0.00e+00 1.06e+00  -2.0 1.49e+00    -  9.98e-01 1.25e-01f  4
+ 339  1.8876590e+03 0.00e+00 1.53e+00  -2.0 3.55e-01    -  1.00e+00 5.00e-01f  2
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 340  1.8796768e+03 0.00e+00 1.27e+00  -2.0 1.80e+00    -  7.26e-01 1.25e-01f  4
+ 341  1.8759869e+03 0.00e+00 1.54e+00  -2.0 3.71e+00    -  8.90e-01 6.25e-02f  5
+ 342  1.8728681e+03 0.00e+00 7.22e-01  -2.0 1.49e+00    -  1.00e+00 1.25e-01f  4
+ 343  1.8630086e+03 0.00e+00 2.72e+00  -2.0 1.41e+00    -  1.00e+00 2.50e-01f  3
+ 344  2.9981490e+03 0.00e+00 2.46e+01  -2.0 1.06e+01    -  4.62e-01 2.97e-01w  1
+ 345  4.2137143e+03 0.00e+00 2.52e+01  -2.0 1.12e+01    -  4.45e-02 3.34e-01w  1
+ 346  3.2390128e+03 0.00e+00 1.07e+01  -2.0 8.81e+00    -  9.29e-02 1.85e-01w  1
+ 347  1.8509794e+03 0.00e+00 1.28e+00  -2.0 4.68e+01    -  4.62e-01 3.72e-02f  3
+ 348  1.8440710e+03 0.00e+00 2.25e+00  -2.0 1.98e+01    -  4.75e-01 1.60e-02f  4
+ 349  1.8362750e+03 0.00e+00 2.48e+00  -2.0 1.55e+00    -  7.58e-01 2.50e-01f  3
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 350  1.8377762e+03 0.00e+00 3.32e+00  -2.0 2.43e+00    -  1.00e+00 2.50e-01f  3
+ 351  1.8355947e+03 0.00e+00 2.42e+00  -2.0 3.12e+00    -  7.27e-01 1.25e-01f  4
+ 352  1.8294679e+03 0.00e+00 1.55e+00  -2.0 1.42e+00    -  1.00e+00 1.25e-01f  4
+ 353  1.8219894e+03 0.00e+00 1.65e+00  -2.0 2.04e+00    -  1.00e+00 1.61e-01f  3
+ 354  1.8153157e+03 0.00e+00 1.52e+00  -2.0 7.02e+00    -  5.41e-01 3.88e-02f  5
+ 355  1.8021295e+03 0.00e+00 1.39e+00  -2.0 8.53e+00    -  7.01e-01 3.55e-02f  5
+ 356  1.7916806e+03 0.00e+00 1.15e+00  -2.0 1.61e+01    -  1.49e-01 1.28e-02f  5
+ 357  2.5394123e+03 0.00e+00 2.50e+01  -2.0 6.95e+00    -  7.30e-01 3.92e-01w  1
+ 358  2.8054669e+03 0.00e+00 1.07e+01  -2.0 8.32e+00    -  1.10e-01 3.01e-01w  1
+ 359  2.5175923e+03 0.00e+00 7.68e+00  -2.0 1.45e+01    -  1.78e-01 1.20e-01w  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 360  1.7831559e+03 0.00e+00 2.32e+00  -2.0 2.85e+00    -  7.30e-01 4.90e-02f  3
+ 361  1.7785800e+03 0.00e+00 2.40e+00  -2.0 2.59e+01    -  1.72e-01 1.39e-02f  4
+ 362  1.7753893e+03 0.00e+00 3.30e+00  -2.0 1.04e+00    -  1.00e+00 5.00e-01f  2
+ 363  1.7651473e+03 0.00e+00 1.43e+00  -2.0 1.50e+00    -  1.00e+00 2.50e-01f  3
+ 364  1.7593184e+03 0.00e+00 3.06e+00  -2.0 7.73e-01    -  1.00e+00 5.00e-01f  2
+ 365  1.7524054e+03 0.00e+00 1.60e+00  -2.0 6.20e-01    -  1.00e+00 5.00e-01f  2
+ 366  1.7498526e+03 0.00e+00 6.35e-01  -2.0 2.13e-01    -  1.00e+00 1.00e+00f  1
+ 367  1.7491943e+03 0.00e+00 6.16e-01  -2.0 9.47e-01    -  1.00e+00 1.25e-01f  4
+ 368  1.7460183e+03 0.00e+00 3.78e-01  -2.0 7.03e-02    -  1.00e+00 1.00e+00f  1
+ 369  1.7429432e+03 0.00e+00 2.46e+00  -2.0 5.52e+00    -  4.91e-01 5.79e-02f  5
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 370  1.7402969e+03 0.00e+00 1.10e+00  -2.0 2.17e+00    -  9.55e-01 6.25e-02f  5
+ 371  1.7336870e+03 0.00e+00 1.67e+00  -2.0 1.09e+00    -  1.00e+00 2.50e-01f  3
+ 372  1.7224301e+03 0.00e+00 1.55e+00  -2.0 4.28e+00    -  7.89e-01 5.13e-02f  4
+ 373  1.7157707e+03 0.00e+00 2.72e+00  -2.0 1.07e+01    -  6.39e-01 3.02e-02f  5
+ 374  1.7108837e+03 0.00e+00 1.78e+00  -2.0 5.41e+00    -  8.94e-01 4.30e-02f  5
+ 375  1.7084271e+03 0.00e+00 2.06e+00  -2.0 3.96e+00    -  9.60e-01 6.25e-02f  5
+ 376  1.7023675e+03 0.00e+00 2.24e+00  -2.0 1.49e+00    -  1.00e+00 2.50e-01f  3
+ 377  1.6959123e+03 0.00e+00 1.12e+00  -2.0 5.46e+00    -  9.20e-01 4.80e-02f  5
+ 378  1.6929635e+03 0.00e+00 1.07e+00  -2.0 2.77e+00    -  8.74e-01 6.25e-02f  5
+ 379  1.6904447e+03 0.00e+00 7.07e-01  -2.0 2.05e-01    -  1.00e+00 1.00e+00f  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 380  1.6896580e+03 0.00e+00 1.02e+00  -2.0 8.37e+00    -  5.96e-01 1.69e-02f  6
+ 381  1.6884530e+03 0.00e+00 8.54e-01  -2.0 1.35e+00    -  1.00e+00 1.25e-01f  4
+ 382  1.6832366e+03 0.00e+00 2.05e+00  -2.0 2.49e-01    -  1.00e+00 1.00e+00f  1
+ 383  1.6761690e+03 0.00e+00 1.07e+00  -2.0 6.60e+00    -  9.80e-01 3.12e-02f  6
+ 384  1.6696253e+03 0.00e+00 1.17e+00  -2.0 7.52e+00    -  5.63e-01 1.99e-02f  5
+ 385  1.6643424e+03 0.00e+00 1.44e+00  -2.0 8.53e+00    -  7.32e-01 1.64e-02f  6
+ 386  1.6589767e+03 0.00e+00 3.52e+00  -2.0 1.38e+01    -  4.67e-01 2.74e-02f  5
+ 387  1.6503099e+03 0.00e+00 4.23e+00  -2.0 1.36e+01    -  5.01e-01 3.80e-02f  5
+ 388  1.6377371e+03 0.00e+00 1.91e+00  -2.0 2.57e+01    -  1.65e-01 1.96e-02f  5
+ 389  1.6319344e+03 0.00e+00 1.54e+00  -2.0 2.56e+01    -  1.71e-01 7.58e-03f  5
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 390  1.6182717e+03 0.00e+00 1.87e+00  -2.0 2.76e+00    -  1.00e+00 1.25e-01f  4
+ 391  1.6088768e+03 0.00e+00 1.37e+00  -2.0 2.60e+01    -  2.57e-01 1.01e-02f  6
+ 392  1.5982084e+03 0.00e+00 2.39e+00  -2.0 4.66e+00    -  1.00e+00 6.76e-02f  4
+ 393  2.8589220e+03 0.00e+00 3.38e+01  -2.0 3.42e+00    -  1.00e+00 1.00e+00w  1
+ 394  5.6714256e+03 0.00e+00 5.96e+01  -2.0 1.05e+01    -  9.53e-01 7.49e-01w  1
+ 395  4.0336614e+03 0.00e+00 5.67e+01  -2.0 1.26e+01    -  5.22e-02 5.77e-01w  1
+ 396  1.5951937e+03 0.00e+00 3.53e+00  -2.0 2.67e+01    -  1.00e+00 1.25e-01f  3
+ 397  1.5918955e+03 0.00e+00 3.10e+00  -2.0 1.96e+00    -  9.57e-01 1.25e-01f  4
+ 398  1.5895318e+03 0.00e+00 2.22e+00  -2.0 1.31e+00    -  1.00e+00 2.50e-01f  3
+ 399  1.5858736e+03 0.00e+00 1.76e+00  -2.0 4.78e+00    -  1.00e+00 6.10e-02f  5
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 400  1.5838726e+03 0.00e+00 1.64e+00  -2.0 1.25e+00    -  1.00e+00 2.50e-01f  3
+ 401  1.5836366e+03 0.00e+00 2.35e+00  -2.0 8.91e-01    -  1.00e+00 2.50e-01f  3
+ 402  1.5832761e+03 0.00e+00 1.65e+00  -2.0 1.24e+00    -  1.00e+00 2.50e-01f  3
+ 403  1.5779712e+03 0.00e+00 1.71e+00  -2.0 3.33e-01    -  1.00e+00 1.00e+00f  1
+ 404  1.5756492e+03 0.00e+00 7.77e-01  -2.0 1.16e+00    -  1.00e+00 1.25e-01f  4
+ 405  1.5744207e+03 0.00e+00 8.27e-01  -2.0 1.81e+00    -  1.00e+00 6.25e-02f  5
+ 406  1.5731871e+03 0.00e+00 8.75e-01  -2.0 4.66e-01    -  1.00e+00 2.50e-01f  3
+ 407  1.5719991e+03 0.00e+00 1.12e+00  -2.0 1.47e-01    -  1.00e+00 1.00e+00f  1
+ 408  1.5714039e+03 0.00e+00 9.39e-01  -2.0 1.54e+00    -  1.00e+00 1.25e-01f  4
+ 409  1.5701972e+03 0.00e+00 8.32e-01  -2.0 4.30e-01    -  1.00e+00 2.50e-01f  3
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 410  1.5648919e+03 0.00e+00 1.08e+00  -2.0 1.81e-01    -  1.00e+00 1.00e+00f  1
+ 411  1.5625087e+03 0.00e+00 6.36e-01  -2.0 2.27e+00    -  1.00e+00 6.25e-02f  5
+ 412  1.5609906e+03 0.00e+00 6.17e-01  -2.0 1.69e+00    -  1.00e+00 6.25e-02f  5
+ 413  1.5592747e+03 0.00e+00 1.41e+00  -2.0 2.09e+00    -  1.00e+00 6.25e-02f  5
+ 414  1.5525505e+03 0.00e+00 1.89e+00  -2.0 1.64e+00    -  1.00e+00 1.25e-01f  4
+ 415  1.5397827e+03 0.00e+00 2.01e+00  -2.0 9.99e+00    -  1.00e+00 3.86e-02f  5
+ 416  1.5342140e+03 0.00e+00 1.11e+00  -2.0 1.57e+01    -  3.53e-01 1.71e-02f  5
+ 417  1.5308317e+03 0.00e+00 8.51e-01  -2.0 3.55e+00    -  9.25e-01 3.12e-02f  6
+ 418  1.5249677e+03 0.00e+00 2.70e+00  -2.0 3.45e+00    -  9.66e-01 9.72e-02f  4
+ 419  1.5165783e+03 0.00e+00 1.56e+00  -2.0 6.36e+00    -  4.81e-01 3.40e-02f  5
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 420  1.5111198e+03 0.00e+00 1.43e+00  -2.0 7.16e+00    -  6.60e-01 3.22e-02f  5
+ 421  2.6909899e+03 0.00e+00 3.68e+01  -2.0 3.48e+00    -  1.00e+00 1.00e+00w  1
+ 422  1.6125377e+03 0.00e+00 1.18e+01  -2.0 3.91e+00    -  1.00e+00 1.00e+00w  1
+ 423  4.8009048e+03 0.00e+00 7.33e+01  -2.0 3.00e+01    -  1.20e-01 2.68e-01w  1
+ 424  1.5126507e+03 0.00e+00 2.14e+00  -2.0 7.05e+00    -  1.25e-01 1.00e+00f  1
+ 425  1.5108322e+03 0.00e+00 2.12e+00  -2.0 7.72e-01    -  1.00e+00 5.00e-01f  2
+ 426  1.5045583e+03 0.00e+00 2.42e-01  -2.0 2.20e-01    -  1.00e+00 1.00e+00f  1
+ 427  1.5040555e+03 0.00e+00 1.67e-01  -2.0 3.20e-02    -  1.00e+00 1.00e+00f  1
+ 428  1.5020190e+03 0.00e+00 8.44e-01  -2.0 8.16e-02    -  1.00e+00 1.00e+00f  1
+ 429  1.5012496e+03 0.00e+00 7.11e-01  -2.0 3.83e-01    -  1.00e+00 2.50e-01f  3
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 430  1.5000139e+03 0.00e+00 9.28e-01  -2.0 1.09e-01    -  1.00e+00 1.00e+00f  1
+ 431  1.4997535e+03 0.00e+00 1.16e+00  -2.0 3.48e-01    -  1.00e+00 5.00e-01f  2
+ 432  1.4983316e+03 0.00e+00 5.32e-01  -2.0 1.27e-01    -  1.00e+00 1.00e+00f  1
+ 433  1.4976171e+03 0.00e+00 3.90e-01  -2.0 8.31e-02    -  1.00e+00 1.00e+00f  1
+ 434  1.4970405e+03 0.00e+00 5.38e-01  -2.0 8.04e-02    -  1.00e+00 1.00e+00f  1
+ 435  1.4962762e+03 0.00e+00 8.53e-01  -2.0 2.63e-01    -  1.00e+00 5.00e-01f  2
+ 436  1.4951695e+03 0.00e+00 4.70e-01  -2.0 3.06e-01    -  1.00e+00 2.50e-01f  3
+ 437  1.4936632e+03 0.00e+00 6.81e-01  -2.0 4.10e-01    -  1.00e+00 2.50e-01f  3
+ 438  1.4926769e+03 0.00e+00 1.07e+00  -2.0 6.59e-01    -  1.00e+00 2.50e-01f  3
+ 439  1.4915728e+03 0.00e+00 9.02e-01  -2.0 2.38e-01    -  1.00e+00 5.00e-01f  2
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 440  1.4899700e+03 0.00e+00 9.48e-01  -2.0 4.21e-01    -  1.00e+00 2.50e-01f  3
+ 441  1.4885799e+03 0.00e+00 1.59e+00  -2.0 8.14e-01    -  1.00e+00 2.50e-01f  3
+ 442  1.4868306e+03 0.00e+00 1.19e+00  -2.0 1.56e+00    -  1.00e+00 1.25e-01f  4
+ 443  1.4860101e+03 0.00e+00 7.12e-01  -2.0 1.25e+00    -  1.00e+00 1.25e-01f  4
+ 444  1.4840415e+03 0.00e+00 6.08e-01  -2.0 4.77e-01    -  1.00e+00 2.50e-01f  3
+ 445  1.5077170e+03 0.00e+00 6.99e+00  -2.0 6.79e-01    -  1.00e+00 1.00e+00w  1
+ 446  1.5204753e+03 0.00e+00 6.27e+00  -2.0 1.23e+00    -  1.00e+00 1.00e+00w  1
+ 447  1.4836716e+03 0.00e+00 1.81e+00  -2.0 6.77e-01    -  1.00e+00 1.00e+00w  1
+ 448  1.4820625e+03 0.00e+00 1.29e+00  -2.0 4.63e-01    -  1.00e+00 2.50e-01f  2
+ 449  1.4792474e+03 0.00e+00 1.47e+00  -2.0 3.70e-01    -  1.00e+00 5.00e-01f  2
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 450  1.4755063e+03 0.00e+00 1.75e+00  -2.0 3.14e+00    -  1.00e+00 6.25e-02f  5
+ 451  1.4729254e+03 0.00e+00 2.34e+00  -2.0 4.11e+00    -  1.00e+00 2.53e-02f  5
+ 452  1.4722030e+03 0.00e+00 1.31e+00  -2.0 2.18e+00    -  9.27e-01 6.25e-02f  5
+ 453  1.4710087e+03 0.00e+00 7.75e-01  -2.0 6.60e-01    -  1.00e+00 2.50e-01f  3
+ 454  1.4693384e+03 0.00e+00 1.21e+00  -2.0 9.35e-01    -  1.00e+00 1.25e-01f  4
+ 455  1.4662903e+03 0.00e+00 1.45e+00  -2.0 2.70e+00    -  1.00e+00 9.05e-02f  4
+ 456  1.4641044e+03 0.00e+00 9.43e-01  -2.0 2.65e+00    -  1.00e+00 4.40e-02f  5
+ 457  1.4616713e+03 0.00e+00 1.11e+00  -2.0 1.10e+00    -  1.00e+00 1.25e-01f  4
+ 458  1.5325896e+03 0.00e+00 7.18e+00  -2.0 7.66e-01    -  1.00e+00 1.00e+00w  1
+ 459  1.5698528e+03 0.00e+00 1.08e+01  -2.0 2.07e+00    -  1.00e+00 1.00e+00w  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 460  1.5510826e+03 0.00e+00 1.21e+01  -2.0 1.82e+00    -  1.00e+00 1.00e+00w  1
+ 461  1.4600440e+03 0.00e+00 1.67e+00  -2.0 1.49e+00    -  1.00e+00 2.50e-01f  2
+ 462  1.4544342e+03 0.00e+00 2.40e+00  -2.0 5.25e-01    -  1.00e+00 1.00e+00f  1
+ 463  1.4531178e+03 0.00e+00 3.08e+00  -2.0 2.37e+00    -  1.00e+00 1.25e-01f  4
+ 464  1.4489934e+03 0.00e+00 1.58e+00  -2.0 6.88e-01    -  1.00e+00 5.00e-01f  2
+ 465  1.4437442e+03 0.00e+00 1.20e+00  -2.0 9.66e-01    -  1.00e+00 2.50e-01f  3
+ 466  1.4412701e+03 0.00e+00 2.52e+00  -2.0 9.07e-01    -  1.00e+00 2.50e-01f  3
+ 467  1.4384895e+03 0.00e+00 1.55e+00  -2.0 4.17e-01    -  1.00e+00 5.00e-01f  2
+ 468  1.4364108e+03 0.00e+00 2.08e+00  -2.0 2.61e-01    -  1.00e+00 1.00e+00f  1
+ 469  1.4332459e+03 0.00e+00 2.14e+00  -2.0 6.54e-01    -  1.00e+00 2.50e-01f  3
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 470  1.4307481e+03 0.00e+00 1.89e+00  -2.0 1.53e+00    -  1.00e+00 1.25e-01f  4
+ 471  1.4265491e+03 0.00e+00 1.24e+00  -2.0 1.90e+00    -  1.00e+00 1.25e-01f  4
+ 472  1.4223727e+03 0.00e+00 1.23e+00  -2.0 5.34e+00    -  1.00e+00 3.12e-02f  6
+ 473  1.4177400e+03 0.00e+00 2.51e+00  -2.0 4.82e+00    -  1.00e+00 3.03e-02f  5
+ 474  1.4155652e+03 0.00e+00 2.03e+00  -2.0 5.96e+00    -  4.86e-01 1.56e-02f  7
+ 475  1.4048633e+03 0.00e+00 9.65e-01  -2.0 2.66e+00    -  8.99e-01 5.88e-02f  5
+ 476  1.4006793e+03 0.00e+00 1.09e+00  -2.0 1.29e+01    -  2.83e-01 1.20e-02f  6
+ 477  1.3973703e+03 0.00e+00 1.49e+00  -2.0 6.74e+00    -  6.14e-01 2.30e-02f  6
+ 478  1.3947813e+03 0.00e+00 6.98e-01  -2.0 4.77e+00    -  6.99e-01 3.06e-02f  6
+ 479  1.4365719e+03 0.00e+00 7.48e+00  -2.0 7.51e-01    -  1.00e+00 1.00e+00w  1
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 480  1.6886095e+03 0.00e+00 1.52e+01  -2.0 2.19e+00    -  1.00e+00 1.00e+00w  1
+ 481  2.9622527e+03 0.00e+00 3.89e+01  -2.0 3.55e+01    -  1.92e-01 1.41e-01w  1
+ 482  1.3912469e+03 0.00e+00 1.63e+00  -2.0 1.13e+01    -  1.00e+00 2.50e-01f  2
+ 483  1.3884631e+03 0.00e+00 1.24e+00  -2.0 9.27e+00    -  5.44e-01 9.44e-03f  6
+ 484  1.3826762e+03 0.00e+00 1.38e+00  -2.0 1.34e+00    -  1.00e+00 1.25e-01f  4
+ 485  1.3716125e+03 0.00e+00 1.95e+00  -2.0 6.80e+00    -  6.21e-01 4.72e-02f  4
+ 486  1.3564652e+03 0.00e+00 1.51e+00  -2.0 1.10e+01    -  5.65e-01 2.46e-02f  4
+ 487  1.3498087e+03 0.00e+00 2.33e+00  -2.0 1.95e+01    -  2.22e-01 1.25e-02f  5
+ 488  1.3391941e+03 0.00e+00 1.78e+00  -2.0 9.16e+00    -  9.17e-01 3.68e-02f  5
+ 489  1.3294329e+03 0.00e+00 1.30e+00  -2.0 9.90e+00    -  3.37e-01 1.73e-02f  5
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 490  1.3188226e+03 0.00e+00 2.61e+00  -2.0 1.18e+01    -  5.14e-01 2.54e-02f  5
+ 491  1.3100497e+03 0.00e+00 2.60e+00  -2.0 1.86e+01    -  4.00e-01 1.85e-02f  5
+ 492  3.1487287e+03 0.00e+00 4.88e+01  -2.0 3.25e+01    -  8.07e-02 1.50e-01w  1
+ 493  1.5138159e+03 0.00e+00 1.14e+01  -2.0 5.09e+00    -  2.59e-01 1.00e+00w  1
+ 494  1.7478149e+03 0.00e+00 1.71e+01  -2.0 1.29e+01    -  1.47e-01 1.83e-01w  1
+ 495  1.3050010e+03 0.00e+00 1.27e+00  -2.0 5.93e+00    -  8.07e-02 9.37e-03f  4
+ 496  1.2975833e+03 0.00e+00 2.26e+00  -2.0 1.70e+00    -  7.09e-01 1.25e-01f  4
+ 497  1.2898212e+03 0.00e+00 1.77e+00  -2.0 1.32e+00    -  1.00e+00 2.50e-01f  3
+ 498  1.2874368e+03 0.00e+00 3.09e+00  -2.0 8.16e-01    -  1.00e+00 5.00e-01f  2
+ 499  1.2857115e+03 0.00e+00 1.19e+00  -2.0 1.24e+00    -  1.00e+00 2.50e-01f  3
+iter    objective    inf_pr   inf_du lg(mu)  ||d||  lg(rg) alpha_du alpha_pr  ls
+ 500  1.2817268e+03 0.00e+00 1.54e+00  -2.0 7.38e-01    -  1.00e+00 2.50e-01f  3
+
+Number of Iterations....: 500
+
+                                   (scaled)                 (unscaled)
+Objective...............:   1.2817268164209240e+03    1.2817268164209240e+03
+Dual infeasibility......:   1.5420203370672305e+00    1.5420203370672305e+00
+Constraint violation....:   0.0000000000000000e+00    0.0000000000000000e+00
+Variable bound violation:   0.0000000000000000e+00    0.0000000000000000e+00
+Complementarity.........:   1.5161423924566167e-02    1.5161423924566167e-02
+Overall NLP error.......:   1.5420203370672305e+00    1.5420203370672305e+00
+
+
+Number of objective function evaluations             = 2833
+Number of objective gradient evaluations             = 501
+Number of equality constraint evaluations            = 0
+Number of inequality constraint evaluations          = 0
+Number of equality constraint Jacobian evaluations   = 0
+Number of inequality constraint Jacobian evaluations = 0
+Number of Lagrangian Hessian evaluations             = 0
+Total seconds in IPOPT                               = 528.571
+
+EXIT: Maximum Number of Iterations Exceeded.
+  0 SNES Function norm 8.040742009938e-03
+  1 SNES Function norm 7.638519261736e-03
+  2 SNES Function norm 7.562102081509e-03
+  3 SNES Function norm 7.486410487669e-03
+  4 SNES Function norm 7.411235086714e-03
+  5 SNES Function norm 7.392025999215e-03
+  6 SNES Function norm 7.382574854929e-03
+  7 SNES Function norm 7.365737836570e-03
+  8 SNES Function norm 7.347383223779e-03
+  9 SNES Function norm 7.331904863119e-03
+ 10 SNES Function norm 7.303373945828e-03
+ 11 SNES Function norm 7.267552991157e-03
+ 12 SNES Function norm 7.244449669777e-03
+ 13 SNES Function norm 7.203081021328e-03
+ 14 SNES Function norm 7.161715187243e-03
+ 15 SNES Function norm 7.114991450879e-03
+ 16 SNES Function norm 7.080727539140e-03
+ 17 SNES Function norm 7.035790786703e-03
+ 18 SNES Function norm 6.969037256615e-03
+ 19 SNES Function norm 6.885442006940e-03
+ 20 SNES Function norm 6.872280744435e-03
+ 21 SNES Function norm 6.797183000869e-03
+ 22 SNES Function norm 6.720921427909e-03
+ 23 SNES Function norm 6.640329352981e-03
+ 24 SNES Function norm 6.560789757227e-03
+ 25 SNES Function norm 6.528034476759e-03
+ 26 SNES Function norm 6.460221419897e-03
+ 27 SNES Function norm 6.407280754760e-03
+ 28 SNES Function norm 6.328981537005e-03
+ 29 SNES Function norm 6.194492903867e-03
+ 30 SNES Function norm 6.058787876308e-03
+ 31 SNES Function norm 6.012359384905e-03
+ 32 SNES Function norm 5.880128011580e-03
+ 33 SNES Function norm 5.828704975665e-03
+ 34 SNES Function norm 5.647820376704e-03
+ 35 SNES Function norm 5.440285418152e-03
+ 36 SNES Function norm 5.220152231432e-03
+ 37 SNES Function norm 4.999201105165e-03
+ 38 SNES Function norm 4.776326608883e-03
+ 39 SNES Function norm 4.594011585575e-03
+ 40 SNES Function norm 4.398600396542e-03
+ 41 SNES Function norm 4.294747649435e-03
+ 42 SNES Function norm 4.069229168642e-03
+ 43 SNES Function norm 3.772005007479e-03
+ 44 SNES Function norm 3.462486169191e-03
+ 45 SNES Function norm 3.332159265069e-03
+ 46 SNES Function norm 3.199648529993e-03
+ 47 SNES Function norm 2.912200747940e-03
+ 48 SNES Function norm 2.653386674903e-03
+ 49 SNES Function norm 2.411080333100e-03
+ 50 SNES Function norm 2.184606982289e-03
+✅ [Galahad] 진짜 곡면 기준 CSV 저장 완료: medium/solver_comparison_galahad_204549_results.csv
+✅ GALAHAD Dual (Contact Pressure) saved to: medium/disk_2_galahad_dual.bp
+OUTER LOOP 1 alpha: 1.0
+Newton steps: 17   Converged: 3
+[DEBUG] Loop 1 | Contact Area: 0.000000
+[DEBUG] Loop 1 | Max psi: 3.0245 | exp(psi) scale: 2.06e+01
+Increment size: 0.1897282655484515
+
+OUTER LOOP 2 alpha: 1.0
+Newton steps: 5   Converged: 3
+[DEBUG] Loop 2 | Contact Area: 0.028530
+[DEBUG] Loop 2 | Max psi: 3.0232 | exp(psi) scale: 2.06e+01
+Increment size: 0.12333872533830269   Ratio: 0.6500809195813013
+
+OUTER LOOP 3 alpha: 1.4900343193257237
+Newton steps: 6   Converged: 3
+[DEBUG] Loop 3 | Contact Area: 0.138600
+[DEBUG] Loop 3 | Max psi: 3.0229 | exp(psi) scale: 2.06e+01
+Increment size: 0.025192879609045742   Ratio: 0.20425766149232388
+
+OUTER LOOP 4 alpha: 2.439200639104808
+Newton steps: 4   Converged: 3
+[DEBUG] Loop 4 | Contact Area: 0.166621
+[DEBUG] Loop 4 | Max psi: 3.0228 | exp(psi) scale: 2.05e+01
+Increment size: 0.012286100320908428   Ratio: 0.4876814604590492
+
+OUTER LOOP 5 alpha: 5.349445965312164
+Newton steps: 4   Converged: 3
+[DEBUG] Loop 5 | Contact Area: 0.173209
+[DEBUG] Loop 5 | Max psi: 3.0228 | exp(psi) scale: 2.05e+01
+Increment size: 0.004344532834907429   Ratio: 0.35361365457141214
+
+OUTER LOOP 6 alpha: 16.387223352344883
+Newton steps: 2   Converged: 3
+[DEBUG] Loop 6 | Contact Area: 0.175203
+[DEBUG] Loop 6 | Max psi: 3.0227 | exp(psi) scale: 2.05e+01
+Increment size: 0.0011591726319218065   Ratio: 0.2668118013997023
+
+OUTER LOOP 7 alpha: 84.95478289516922
+Newton steps: 1   Converged: 3
+[DEBUG] Loop 7 | Contact Area: 0.175823
+[DEBUG] Loop 7 | Max psi: 3.0227 | exp(psi) scale: 2.05e+01
+Increment size: 0.0003366572726633302   Ratio: 0.2904289347352706
+
+OUTER LOOP 8 alpha: 100.0
+Newton steps: 1   Converged: 3
+[DEBUG] Loop 8 | Contact Area: 0.175583
+[DEBUG] Loop 8 | Max psi: 3.0227 | exp(psi) scale: 2.05e+01
+Increment size: 0.00025447421041014935   Ratio: 0.7558850827637786
+
+OUTER LOOP 9 alpha: 100.0
+Newton steps: 1   Converged: 3
+[DEBUG] Loop 9 | Contact Area: 0.175568
+[DEBUG] Loop 9 | Max psi: 3.0227 | exp(psi) scale: 2.05e+01
+Increment size: 4.4056608828922213e-05   Ratio: 0.1731279910758496
+
+✅ PG Dual (Contact Pressure) successfully saved to: /home/jovyan/shared/examples/01_obstacle_problem/output/pg_dual_51323.bp
+Saving data to: /home/jovyan/shared/examples/01_obstacle_problem/output/example_polyorder1_51323.csv
+     Energy  Complementarity  ...   dofs      Step size rule
+0 -0.029512     4.605035e+01  ...  51323  double_exponential
+1 -0.045975     1.979771e-03  ...  51323  double_exponential
+2 -0.048393     1.832306e-03  ...  51323  double_exponential
+3 -0.048675     3.540863e-04  ...  51323  double_exponential
+4 -0.048701     4.552913e-05  ...  51323  double_exponential
+5 -0.048703     3.198080e-06  ...  51323  double_exponential
+6 -0.048703     9.958616e-08  ...  51323  double_exponential
+7 -0.048703     2.410156e-08  ...  51323  double_exponential
+8 -0.048703     1.815419e-11  ...  51323  double_exponential
+
+[9 rows x 11 columns]
+OUTER LOOP 1 alpha: 1.0
+Newton steps: 15   Converged: 3
+[DEBUG] Loop 1 | Contact Area: 0.000000
+[DEBUG] Loop 1 | Max psi: 2.8046 | exp(psi) scale: 1.65e+01
+Increment size: 0.18916280599137145
+
+OUTER LOOP 2 alpha: 1.0
+Newton steps: 10   Converged: 3
+[DEBUG] Loop 2 | Contact Area: 0.063931
+[DEBUG] Loop 2 | Max psi: 2.7998 | exp(psi) scale: 1.64e+01
+Increment size: 0.11992633096699207   Ratio: 0.6339847325613389
+
+OUTER LOOP 3 alpha: 1.4900343193257237
+Newton steps: 10   Converged: 3
+[DEBUG] Loop 3 | Contact Area: 0.118219
+[DEBUG] Loop 3 | Max psi: 2.7995 | exp(psi) scale: 1.64e+01
+Increment size: 0.018229433864690756   Ratio: 0.15200526621387372
+
+OUTER LOOP 4 alpha: 2.439200639104808
+Newton steps: 5   Converged: 3
+[DEBUG] Loop 4 | Contact Area: 0.127759
+[DEBUG] Loop 4 | Max psi: 10.1040 | exp(psi) scale: 2.44e+04
+Increment size: 0.0057283577080226395   Ratio: 0.3142367311317386
+
+OUTER LOOP 5 alpha: 5.349445965312164
+Newton steps: 4   Converged: 3
+[DEBUG] Loop 5 | Contact Area: 0.129874
+[DEBUG] Loop 5 | Max psi: 32.8830 | exp(psi) scale: 1.91e+14
+Increment size: 0.001790400278829874   Ratio: 0.3125503626148198
+
+OUTER LOOP 6 alpha: 16.387223352344883
+Newton steps: 13   Converged: 3
+[DEBUG] Loop 6 | Contact Area: 0.131358
+[DEBUG] Loop 6 | Max psi: 98.3436 | exp(psi) scale: 5.13e+42
+Increment size: 0.0010566907762379037   Ratio: 0.5901980628200694
+
+OUTER LOOP 7 alpha: 84.95478289516922
+Newton steps: 6   Converged: 3
+[DEBUG] Loop 7 | Contact Area: 0.132570
+[DEBUG] Loop 7 | Max psi: 418.5178 | exp(psi) scale: 5.75e+181
+Increment size: 0.0017295217233573167   Ratio: 1.636734002273463
+
+OUTER LOOP 8 alpha: 100.0
+Newton steps: 22   Converged: 3
+[DEBUG] Loop 8 | Contact Area: 0.132330
+[DEBUG] Loop 8 | Max psi: 795.8010 | exp(psi) scale: inf
+Increment size: 0.0006753046544344767   Ratio: 0.3904574572926366
+
+OUTER LOOP 9 alpha: 100.0
+Newton steps: 4   Converged: 3
+[DEBUG] Loop 9 | Contact Area: 0.132343
+[DEBUG] Loop 9 | Max psi: 1173.2683 | exp(psi) scale: inf
+Increment size: 0.00010901857003712676   Ratio: 0.1614361300803156
+
+OUTER LOOP 10 alpha: 100.0
+Newton steps: 1   Converged: 3
+[DEBUG] Loop 10 | Contact Area: 0.132351
+[DEBUG] Loop 10 | Max psi: 1550.8415 | exp(psi) scale: inf
+Increment size: 4.742030994298367e-05   Ratio: 0.4349746096177419
+
+✅ PG Dual (Contact Pressure) successfully saved to: /home/jovyan/shared/examples/01_obstacle_problem/output/pg_dual_204549.bp
+Saving data to: /home/jovyan/shared/examples/01_obstacle_problem/output/example_polyorder2_204549.csv
+     Energy  Complementarity  ...    dofs      Step size rule
+0 -0.034379     4.632148e+01  ...  204549  double_exponential
+1 -0.047743     1.423824e-03  ...  204549  double_exponential
+2 -0.048347     1.062830e-03  ...  204549  double_exponential
+3 -0.048393     1.516974e-04  ...  204549  double_exponential
+4 -0.048399     1.584477e-05  ...  204549  double_exponential
+5 -0.048404     8.746401e-07  ...  204549  double_exponential
+6 -0.048408     1.542486e-06  ...  204549  double_exponential
+7 -0.048407     1.369246e-07  ...  204549  double_exponential
+8 -0.048407     4.412497e-09  ...  204549  double_exponential
+9 -0.048407     6.632220e-09  ...  204549  double_exponential
+
+[10 rows x 11 columns]
+✅ [IPOPT (Hessian=True)] 진짜 곡면 기준 CSV 저장 완료: medium/solver_comparison_ipopt_hessian_True_204549_results.csv
+✅ IPOPT(Hessian=True) Dual (Contact Pressure) saved to: medium/disk_2_ipopt_hessian_True_dual.bp
+✅ [IPOPT (Hessian=False)] 진짜 곡면 기준 CSV 저장 완료: medium/solver_comparison_ipopt_hessian_False_204549_results.csv
+✅ IPOPT(Hessian=False) Dual (Contact Pressure) saved to: medium/disk_2_ipopt_hessian_False_dual.bp
+
+✅ Time log saved successfully to: medium/time_log_disk_2.txt
+Traceback (most recent call last):
+  File "/home/jovyan/shared/examples/01_obstacle_problem/compare_all.py", line 323, in <module>
+    u_snes, num_snes_iterations = snes_solve(
+                                  ^^^^^^^^^^^
+  File "/home/jovyan/shared/examples/01_obstacle_problem/obstacle_snes.py", line 117, in snes_solve
+    problem.solve()
+  File "/usr/local/dolfinx-real/lib/python3.12/dist-packages/dolfinx/fem/petsc.py", line 1351, in solve
+    self.solver.solve(None, self.x)
+  File "petsc4py/PETSc/SNES.pyx", line 1738, in petsc4py.PETSc.SNES.solve
+petsc4py.PETSc.Error: error code 91
+[0] SNESSolve() at /usr/local/petsc/src/snes/interface/snes.c:4919
+[0] SNESSolve has not converged

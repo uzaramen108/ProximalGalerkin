@@ -45,4 +45,4 @@ def generate_disk(filename: Path, res: float, order: int = 1, refinement_level: 
 
 if __name__ == "__main__":
     for i in range(4):
-        generate_disk(Path("meshes/disk.xdmf"), res=0.1, order=2, refinement_level=i)
+        generate_disk(Path("meshes/disk.xdmf"), res=0.034, order=2, refinement_level=i)
