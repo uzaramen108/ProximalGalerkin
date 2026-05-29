@@ -1,7 +1,7 @@
 --- Solver Execution Time Log (Mesh: disk_1) ---
-Galahad Time: 0.0236 seconds
-LVPP (1st order) Time: 0.4719 seconds
-LVPP (2nd order) Time: 2.3877 seconds
-IPOPT (with Hessian) Time: 0.0329 seconds
-IPOPT (without Hessian) Time: 0.6940 seconds
-SNES Time: 0.1821 seconds
+Galahad Time: 0.0137 seconds
+LVPP (1st order) Time: 0.3615 seconds
+LVPP (2nd order) Time: 1.2103 seconds
+IPOPT (with Hessian) Time: 0.0276 seconds
+IPOPT (without Hessian) Time: 0.5946 seconds
+SNES Time: 0.0773 seconds

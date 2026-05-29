@@ -192,9 +192,9 @@ def snes_solve(
     df_new = pd.DataFrame(results_data)
     
     if csv_filename.exists():
-        df_new.to_csv(csv_filename, mode='a', header=False, index=False)
+        df_new.to_csv(csv_filename, mode='a', header=False, index=False, float_format='%.15e')
     else:
-        df_new.to_csv(csv_filename, mode='w', header=True, index=False)
+        df_new.to_csv(csv_filename, mode='w', header=True, index=False, float_format='%.15e')
     print(f"\n✅ SNES Results successfully saved to: {csv_filename}")
     # -------------------------------------------------------------
 

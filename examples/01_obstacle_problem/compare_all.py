@@ -90,7 +90,7 @@ if __name__ == "__main__":
             phi_vals = np.full_like(x[0], -10.0) 
             R = 0.1        
             L = 0.4       
-            Z_top = -0.2   
+            Z_top = -0.02   
             Z_center = Z_top - R  
             
             dx = np.abs(x[0] - np.round(x[0] / L) * L) 
@@ -147,9 +147,9 @@ if __name__ == "__main__":
         csv_filename = args.result_dir / f"solver_comparison_{filename_prefix}_{mesh_dof}_results.csv"
         df_new = pd.DataFrame(results_data)
         if csv_filename.exists():
-            df_new.to_csv(csv_filename, mode='a', header=False, index=False)
+            df_new.to_csv(csv_filename, mode='a', header=False, index=False, float_format='%.15e')
         else:
-            df_new.to_csv(csv_filename, mode='w', header=True, index=False)
+            df_new.to_csv(csv_filename, mode='w', header=True, index=False, float_format='%.15e')
         print(f"✅ [{solver_name}] 진짜 곡면 기준 CSV 저장 완료: {csv_filename}")
     # ==========================================================
 

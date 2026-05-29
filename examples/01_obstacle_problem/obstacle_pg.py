@@ -342,7 +342,7 @@ def solve_problem(
         df["Step size rule"] = [step_size_rule] * (k + 1)
         filename = f"./example_polyorder{polynomial_order}_{num_primal_dofs}.csv"
         print(f"Saving data to: {str(output_dir / filename)}")
-        df.to_csv(output_dir / filename, index=False)
+        df.to_csv(output_dir / filename, index=False, float_format='%.15e')
         rank_print(df, msh.comm)
 
     if k == maximum_number_of_outer_loop_iterations - 1:
