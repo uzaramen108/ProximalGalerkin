@@ -240,24 +240,21 @@ def solve_problem(
         converged_reason = problem.solver.getConvergedReason()
         n = problem.solver.getIterationNumber()
         rank_print(f"Newton steps: {n}   Converged: {converged_reason}", msh.comm)
-        # ★ 디버그 추가 1: 접촉 면적 추적 (u가 phi와 오차 1e-4 이내로 맞닿은 영역의 넓이)
         contact_form = fem.form(conditional(lt(u, phi + 1e-4), fem.Constant(msh, 1.0), fem.Constant(msh, 0.0)) * dx)
         contact_area = allreduce_scalar(contact_form)
         rank_print(f"[DEBUG] Loop {k+1} | Contact Area: {contact_area:.6f}", msh.comm)
-        # ★ 디버그 추가 2: 잠재 변수(psi)의 최댓값 추적
         V_psi, _ = V.sub(1).collapse()
         psi_func = fem.Function(V_psi)
         psi_func.interpolate(sol.sub(1))
         max_psi = np.max(psi_func.x.array)
         rank_print(f"[DEBUG] Loop {k+1} | Max psi: {max_psi:.4f} | exp(psi) scale: {np.exp(max_psi):.2e}", msh.comm)
         
-        '''
-        # ★ 추가: 현재 루프의 u 저장
+        #'''
         u_vis.interpolate(sol.sub(0))
         loop_filename = output_dir / f"example_polyorder{polynomial_order}_{k+1}.bp"
         with io.VTXWriter(msh.comm, loop_filename, [u_vis]) as bp:
             bp.write(float(k))
-        '''
+        #'''
         # Check outer loop convergence
         energy = allreduce_scalar(energy_form)
         complementarity = np.abs(allreduce_scalar(complementarity_form))
@@ -303,24 +300,16 @@ def solve_problem(
     num_primal_dofs = V_primal.dofmap.index_map.size_global
 
     # ==========================================================
-    # ★ 추가: LVPP의 Dual Variable (Contact Pressure) 계산 및 저장
+    # 추가: LVPP의 Dual Variable (Contact Pressure) 계산 및 저장
     # ==========================================================
-    # PG 방법론에서 반발력(Dual)은 수식적으로 (psi_k - psi) / alpha 입니다.
     dual_expr = (psi_k - psi) / alpha
-    
-    # 반발력을 담을 FEniCS 함수 생성 (이름을 SNES와 똑같이 맞춤)
     dual_func = fem.Function(V_primal, name="contact_pressure")
-    
-    # UFL 수식을 계산하여 함수에 보간(Interpolate)
     expr = fem.Expression(dual_expr, V_primal.element.interpolation_points)
     dual_func.interpolate(expr)
-    
-    # Paraview 확인용 .bp 파일로 저장
     dual_bp_filename = output_dir / f"pg_dual_{num_primal_dofs}.bp"
     with io.VTXWriter(msh.comm, dual_bp_filename, [dual_func]) as bp:
         bp.write(0.0)
     rank_print(f"✅ PG Dual (Contact Pressure) successfully saved to: {dual_bp_filename}", msh.comm)
-    # ==========================================================
 
     phi_out_space = fem.functionspace(msh, basix.ufl.element("Lagrange", msh.basix_cell(), 6))
     phi_out = fem.Function(phi_out_space, name="phi")

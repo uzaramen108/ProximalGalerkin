@@ -42,7 +42,7 @@ def snes_solve(
     with dolfinx.io.XDMFFile(MPI.COMM_WORLD, filename, "r") as xdmf:
         mesh = xdmf.read_mesh(name="mesh")
 
-    V = dolfinx.fem.functionspace(mesh, ("Lagrange", 2))
+    V = dolfinx.fem.functionspace(mesh, ("Lagrange", 1))
 
     def phi_set(x):
         # 1. 배경은 막이 닿지 않도록 아주 깊은 곳(-10.0)으로 설정
@@ -220,6 +220,7 @@ if __name__ == "__main__":
             "snes_max_it": 1000,
             "snes_atol": 1e-8,
             "snes_rtol": 1e-8,
+            "snes_linesearch_type": "bt",
             "snes_stol": 1e-8,
         },
     )

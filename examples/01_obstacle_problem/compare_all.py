@@ -85,11 +85,10 @@ if __name__ == "__main__":
         V_exact = dolfinx.fem.functionspace(current_mesh, ("Lagrange", degree_exact))
         phi_exact = dolfinx.fem.Function(V_exact)
         
-        # 기성님이 주신 원본 파이프 수식
         def phi_set_exact(x):
             phi_vals = np.full_like(x[0], -10.0) 
-            R = 0.1        
-            L = 0.4       
+            R = 0.02        
+            L = 0.2      
             Z_top = -0.02   
             Z_center = Z_top - R  
             
@@ -152,7 +151,7 @@ if __name__ == "__main__":
             df_new.to_csv(csv_filename, mode='w', header=True, index=False, float_format='%.15e')
         print(f"✅ [{solver_name}] 진짜 곡면 기준 CSV 저장 완료: {csv_filename}")
     # ==========================================================
-
+    '''
     # Solve with Galahad
     x_g = dolfinx.fem.Function(V, name="galahad")
     x_g.x.array[:] = 0.0
@@ -317,7 +316,7 @@ if __name__ == "__main__":
         f.write(f"IPOPT (without Hessian) Time: {ipopt_times[False]:.4f} seconds\n")
 
     print(f"\n✅ Time log saved successfully to: {log_filename}")
-
+    '''
     # Solve with SNES
     start_time = time.perf_counter()
     u_snes, num_snes_iterations = snes_solve(
@@ -330,6 +329,7 @@ if __name__ == "__main__":
             "pc_factor_mat_solver_type": "mumps",
             "snes_error_if_not_converged": True,
             "ksp_error_if_not_converged": True,
+            "snes_linesearch_type": "bt",
         },
     )
     snes_time = time.perf_counter() - start_time
@@ -365,18 +365,21 @@ if __name__ == "__main__":
     
     with open(log_filename, "w", encoding="utf-8") as f:
         f.write(f"--- Solver Execution Time Log (Mesh: {mesh_density}) ---\n")
+        '''
         f.write(f"Galahad Time: {galahad_time:.4f} seconds\n")
         f.write(f"LVPP (1st order) Time: {lvpp_1st_time:.4f} seconds\n")
         f.write(f"LVPP (2nd order) Time: {lvpp_2nd_time:.4f} seconds\n")
         f.write(f"IPOPT (with Hessian) Time: {ipopt_times[True]:.4f} seconds\n")
         f.write(f"IPOPT (without Hessian) Time: {ipopt_times[False]:.4f} seconds\n")
+        '''
         f.write(f"SNES Time: {snes_time:.4f} seconds\n")
 
     print(f"\n✅ Time log saved successfully to: {log_filename}")
-
+    '''
     print(f"{args.infile} Galahad iterations: {num_galahad_iterations}")
     print(f"{args.infile} llvp iterations: (P=1) {max_it}")
     print(f"{args.infile} llvp iterations: (P=2) {max_it_2}")
     print(f"{args.infile} Ipopt iterations: (With hessian) {ipopt_iteration_count[True]}")
     print(f"{args.infile} Ipopt iterations: (Without hessian) {ipopt_iteration_count[False]}")
+    '''
     print(f"{args.infile} SNES iterations: {num_snes_iterations}")

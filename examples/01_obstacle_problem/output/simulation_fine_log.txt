@@ -1,0 +1,63 @@
+  0 SNES Function norm 6.959590619595e-03
+  1 SNES Function norm 6.611490350001e-03
+  2 SNES Function norm 6.545354599393e-03
+  3 SNES Function norm 6.479854930119e-03
+  4 SNES Function norm 6.414849474192e-03
+  5 SNES Function norm 6.398586265917e-03
+  6 SNES Function norm 6.390261400251e-03
+  7 SNES Function norm 6.377410049757e-03
+  8 SNES Function norm 6.361593591732e-03
+  9 SNES Function norm 6.345418505709e-03
+ 10 SNES Function norm 6.328449691673e-03
+ 11 SNES Function norm 6.311678197307e-03
+ 12 SNES Function norm 6.289138333078e-03
+ 13 SNES Function norm 6.261504649461e-03
+ 14 SNES Function norm 6.254583684550e-03
+ 15 SNES Function norm 6.222361222273e-03
+ 16 SNES Function norm 6.188716283682e-03
+ 17 SNES Function norm 6.153579625478e-03
+ 18 SNES Function norm 6.125046771469e-03
+ 19 SNES Function norm 6.093630150325e-03
+ 20 SNES Function norm 6.065572679546e-03
+ 21 SNES Function norm 5.994601331002e-03
+ 22 SNES Function norm 5.956889416194e-03
+ 23 SNES Function norm 5.951534156333e-03
+ 24 SNES Function norm 5.889920260927e-03
+ 25 SNES Function norm 5.823178790842e-03
+ 26 SNES Function norm 5.754843540329e-03
+ 27 SNES Function norm 5.686309359630e-03
+ 28 SNES Function norm 5.618469034222e-03
+ 29 SNES Function norm 5.602651051655e-03
+ 30 SNES Function norm 5.538553122125e-03
+ 31 SNES Function norm 5.460776756976e-03
+ 32 SNES Function norm 5.347516638887e-03
+ 33 SNES Function norm 5.241079712174e-03
+ 34 SNES Function norm 5.191140568097e-03
+ 35 SNES Function norm 5.074534458041e-03
+ 36 SNES Function norm 4.957091577820e-03
+ 37 SNES Function norm 4.877786786271e-03
+ 38 SNES Function norm 4.732957455879e-03
+ 39 SNES Function norm 4.568087013697e-03
+ 40 SNES Function norm 4.387083466704e-03
+ 41 SNES Function norm 4.209606988204e-03
+ 42 SNES Function norm 4.053980615149e-03
+ 43 SNES Function norm 3.887298820635e-03
+ 44 SNES Function norm 3.721630477065e-03
+ 45 SNES Function norm 3.568479482492e-03
+ 46 SNES Function norm 3.445378071148e-03
+ 47 SNES Function norm 3.272251761182e-03
+ 48 SNES Function norm 3.040743725434e-03
+ 49 SNES Function norm 2.904632356952e-03
+ 50 SNES Function norm 2.807686007702e-03
+Traceback (most recent call last):
+  File "/home/jovyan/shared/examples/01_obstacle_problem/compare_all.py", line 322, in <module>
+    u_snes, num_snes_iterations = snes_solve(
+                                  ^^^^^^^^^^^
+  File "/home/jovyan/shared/examples/01_obstacle_problem/obstacle_snes.py", line 117, in snes_solve
+    problem.solve()
+  File "/usr/local/dolfinx-real/lib/python3.12/dist-packages/dolfinx/fem/petsc.py", line 1351, in solve
+    self.solver.solve(None, self.x)
+  File "petsc4py/PETSc/SNES.pyx", line 1738, in petsc4py.PETSc.SNES.solve
+petsc4py.PETSc.Error: error code 91
+[0] SNESSolve() at /usr/local/petsc/src/snes/interface/snes.c:4919
+[0] SNESSolve has not converged
